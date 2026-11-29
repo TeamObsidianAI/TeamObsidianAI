@@ -1,583 +1,601 @@
 {
-  "generated_at": "2026-11-28T16:39:50.187096+00:00",
+  "generated_at": "2026-11-29T16:45:49.340410+00:00",
   "stats": {
-    "total_products_scraped": 111,
+    "total_products_scraped": 95,
     "by_platform": {
-      "amazon": 111
+      "amazon": 95
     }
   },
   "analysis": {
     "buy_now": [
       {
         "rank": 1,
-        "score": 88,
-        "product": "Oura Ring 5 Sizing Kit & Smart Health Ring Accessories",
-        "category": "Wearable Health Tech",
+        "score": 82,
+        "product": "Insulated Stainless Steel Tumbler with Handle and Straw Lid 40oz",
+        "category": "Home & Kitchen / Drinkware",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "high",
-        "reason": "The Oura Ring 5 Sizing Kit appearing in Amazon Electronics Top 20 signals massive consumer interest in smart health rings right before the holiday gifting peak — third-party accessories, sizing kits, and ring guards are all dropshippable at strong margins. The wearable health category is exploding and this product sits at an ideal $25–$80 accessory price point without being dominated by Apple or Samsung.",
-        "price_range": "$25–$80",
+        "reason": "Stanley Quencher and HydroJug Traveler both ranking top 2 in Home & Kitchen confirms the 40oz insulated tumbler niche is at peak seasonal gifting demand this Black Friday/Cyber Monday week. Generic white-label versions with ceramic lining and triple-wall insulation can be sourced cheaply and sold at strong margin without brand conflict.",
+        "price_range": "$28–$55",
         "margin_estimate": "high",
         "urgency": "Act within 3 days",
         "search_terms": [
-          "oura ring accessories",
-          "smart ring sizing kit",
-          "health tracking ring",
-          "oura ring guard"
+          "40oz insulated tumbler with handle",
+          "ceramic lined water bottle",
+          "stanley tumbler dupe",
+          "leak proof travel tumbler"
         ],
-        "image_keywords": "smart ring,health wearable,finger tracker",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61HAkWN1-LL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "insulated tumbler,stainless steel cup,straw lid",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/41fVlf8ZJyL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 2,
-        "score": 85,
-        "product": "Portable Waterproof Bluetooth Speaker with Punchy Bass (JBL Go 4 Style)",
-        "category": "Portable Audio",
+        "score": 79,
+        "product": "Owala-Style FreeSip Stainless Steel Water Bottle 24oz Double Wall",
+        "category": "Home & Kitchen / Drinkware",
+        "platforms": [
+          "amazon",
+          "tiktok"
+        ],
+        "confidence": "high",
+        "reason": "The 24oz single-serve water bottle with built-in straw-and-sip spout design is trending at #3 in Home & Kitchen and commands heavy TikTok gifting content heading into the holiday stretch — generics are freely sourceable.",
+        "price_range": "$22–$40",
+        "margin_estimate": "high",
+        "urgency": "Act within 5 days",
+        "search_terms": [
+          "owala style water bottle",
+          "freesip bottle dupe",
+          "24oz insulated water bottle",
+          "straw sip water bottle"
+        ],
+        "image_keywords": "colorful water bottle,stainless steel bottle,sip straw",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51SbWPkLSRL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 3,
+        "score": 76,
+        "product": "Ultra-Soft Fleece Throw Blanket 50x60 Inch for Couch and Bed",
+        "category": "Home & Kitchen / Bedding & Throws",
+        "platforms": [
+          "amazon",
+          "tiktok"
+        ],
+        "confidence": "high",
+        "reason": "Cozy fleece throw blankets are peak-seasonal right now (late November gifting), with Bedsure's GentleSoft version sitting at #8 in Home & Kitchen — white-label fleece throws are extremely easy to source and photograph for TikTok gift guides.",
+        "price_range": "$20–$38",
+        "margin_estimate": "high",
+        "urgency": "Act within 3 days",
+        "search_terms": [
+          "soft fleece throw blanket",
+          "couch blanket gift",
+          "cozy blanket for women",
+          "lightweight throw blanket"
+        ],
+        "image_keywords": "soft throw blanket,cozy couch blanket,fleece blanket folded",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/91pivOofzNL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 4,
+        "score": 74,
+        "product": "Hotel Luxury Deep Pocket Microfiber Bed Sheet Set Queen 4-Piece",
+        "category": "Home & Kitchen / Bedding",
         "platforms": [
           "amazon"
         ],
         "confidence": "high",
-        "reason": "JBL Go 4 is #15 in Electronics bestsellers during peak holiday season — white-label ultra-portable waterproof Bluetooth speakers in the $20–$45 range are abundantly sourceable and trending hard for gifting. This category has massive TikTok lifestyle content driving organic discovery and buyers are actively searching for budget alternatives to JBL.",
-        "price_range": "$20–$55",
-        "margin_estimate": "high",
-        "urgency": "Act within 3 days",
+        "reason": "Both a branded hotel-collection sheet set (#4) and Amazon Basics version (#10) ranking simultaneously in Home & Kitchen bestsellers signals massive category demand — generic microfiber 4-piece sets are a Black Friday staple with strong gifting velocity.",
+        "price_range": "$25–$50",
+        "margin_estimate": "medium",
+        "urgency": "Act within 5 days",
         "search_terms": [
-          "waterproof bluetooth speaker",
-          "mini portable speaker",
-          "outdoor bluetooth speaker",
-          "compact wireless speaker"
+          "queen bed sheet set 4 piece",
+          "hotel luxury sheets deep pocket",
+          "microfiber cooling sheets",
+          "wrinkle free bed sheets"
+        ],
+        "image_keywords": "white bed sheets,hotel bedding,microfiber sheet set",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 72,
+        "product": "JBL-Style Ultra-Portable Waterproof Bluetooth Speaker with Punchy Bass",
+        "category": "Electronics / Audio",
+        "platforms": [
+          "amazon",
+          "tiktok"
+        ],
+        "confidence": "high",
+        "reason": "JBL Go 4 at #13 in Electronics confirms the compact waterproof Bluetooth speaker segment is surging for holiday gifting — unbranded equivalents with IPX7 waterproofing in the $25–$50 range are highly dropshippable with strong TikTok unboxing appeal.",
+        "price_range": "$25–$55",
+        "margin_estimate": "medium",
+        "urgency": "Act within 5 days",
+        "search_terms": [
+          "mini waterproof bluetooth speaker",
+          "portable outdoor speaker gift",
+          "compact bass speaker",
+          "ipx7 bluetooth speaker"
         ],
         "image_keywords": "portable bluetooth speaker,waterproof speaker,compact audio device",
         "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 3,
-        "score": 83,
-        "product": "40oz Insulated Stainless Steel Tumbler with Handle and Straw",
-        "category": "Drinkware & Kitchen",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Stanley Quencher H2.0 is #1 in Home & Kitchen AND Owala FreeSip is #2 — the insulated tumbler market is at absolute peak holiday demand on November 28 (Black Friday/Cyber Monday week) and white-label equivalents sell at 60–70% margins. These are lightweight, shippable, and TikTok's #DrinkwareTok community drives continuous viral loops.",
-        "price_range": "$22–$45",
-        "margin_estimate": "high",
-        "urgency": "Act within 24 hours — peak window NOW",
-        "search_terms": [
-          "40oz tumbler with handle",
-          "insulated tumbler straw",
-          "stanley tumbler dupe",
-          "stainless steel water bottle"
-        ],
-        "image_keywords": "insulated tumbler,stainless steel cup,drinkware handle",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51M9tu3lpIL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 4,
-        "score": 81,
-        "product": "USB-C Wired Earbuds with Inline Remote and Microphone",
-        "category": "Personal Audio Accessories",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Apple EarPods USB-C (#8 in Electronics) proves massive demand for USB-C wired earbuds — the market shift away from 3.5mm has created a gap for affordable third-party USB-C earphones that dropshippers can source at $3–8 and retail at $18–35. This is a lightweight, low-shipping-cost product with evergreen demand amplified by holiday gifting.",
-        "price_range": "$18–$35",
-        "margin_estimate": "high",
-        "urgency": "Act within 3 days",
-        "search_terms": [
-          "usb-c wired earbuds",
-          "usb c earphones with mic",
-          "type c headphones",
-          "wired earbuds iphone 15"
-        ],
-        "image_keywords": "usb-c earbuds,wired headphones,earphones remote",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/513OSdW4elL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 5,
-        "score": 79,
-        "product": "Cozy Fleece Throw Blanket 50x60 for Christmas Gifting",
-        "category": "Home Textiles & Seasonal Decor",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "high",
-        "reason": "Bedsure GentleSoft Throw Blanket is #8 in Home & Kitchen with explicit Christmas gifting positioning — fleece throw blankets are sourced cheaply, ship lightweight, and are one of the highest-converting TikTok gifting products during November/December with #CozySzn content driving millions of views.",
-        "price_range": "$20–$42",
-        "margin_estimate": "high",
-        "urgency": "Act within 24 hours — Christmas gift buying peaks NOW",
-        "search_terms": [
-          "cozy fleece throw blanket gift",
-          "christmas blanket women",
-          "soft blanket christmas gift",
-          "thanksgiving blanket couch"
-        ],
-        "image_keywords": "fleece throw blanket,cozy couch blanket,soft white blanket",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lQ6usyNEL._AC_UL300_SR300,200_.jpg"
-      },
-      {
         "rank": 6,
-        "score": 77,
-        "product": "HD Streaming Stick with Voice Remote and Long-Range WiFi",
-        "category": "Streaming Devices",
+        "score": 70,
+        "product": "Smart Fitness Sleep Tracking Ring Health Monitor Wearable",
+        "category": "Electronics / Wearables",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "high",
-        "reason": "Roku Streaming Stick (#6) and Amazon Fire TV Stick HD (#14) and 4K Plus (#13) all appearing simultaneously in Electronics bestsellers signals an exploding demand window for streaming accessories and complementary products like HDMI adapters, universal remotes, and streaming device wall mounts — all sourceable without brand restrictions.",
-        "price_range": "$25–$60",
-        "margin_estimate": "medium",
-        "urgency": "Act within 5 days",
+        "reason": "OURA Ring 5 sizing kit at #16 in Electronics bestsellers signals the smart ring health tracker category is exploding right now — generic smart rings with sleep, SpO2, and heart rate tracking are available for dropshipping at strong margin under the OURA price ceiling.",
+        "price_range": "$45–$120",
+        "margin_estimate": "high",
+        "urgency": "Act within 7 days",
         "search_terms": [
-          "streaming stick accessories",
-          "tv stick wall mount",
-          "universal streaming remote",
-          "hdmi adapter for streaming"
+          "smart ring health tracker",
+          "sleep tracking ring",
+          "fitness ring wearable",
+          "oura ring alternative"
         ],
-        "image_keywords": "streaming stick,TV remote,HDMI device",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CBWyQfKhL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "smart ring,health tracker ring,wearable fitness ring",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YX4bH7zaL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 7,
-        "score": 75,
-        "product": "Luxury Hotel-Quality Microfiber Bed Sheet Set Queen Size",
-        "category": "Bedding & Sleep",
+        "score": 68,
+        "product": "Wireless Noise Cancelling On-Ear Bluetooth Headphones 50-Hour Battery",
+        "category": "Electronics / Audio",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "high",
-        "reason": "Both a branded sheet set (#3) and Amazon Basics sheets (#5) are in Home & Kitchen top 10, confirming that soft, cooling microfiber bed sheet sets are a proven evergreen category with massive holiday purchase intent — white-label dropshippable versions with hotel branding convert well at 55-65% margins.",
-        "price_range": "$28–$55",
-        "margin_estimate": "high",
-        "urgency": "Act within 5 days",
+        "reason": "Sony WH-CH520 (#17) and Beats Solo 4 (#5) both ranking in Electronics while Beats Studio Pro also charts confirms on-ear headphones are a dominant holiday gift category — unbranded ANC headphones with 40–50hr battery at the $35–$70 price point can capture spillover demand.",
+        "price_range": "$35–$75",
+        "margin_estimate": "medium",
+        "urgency": "Act within 7 days",
         "search_terms": [
-          "cooling bed sheets queen",
-          "hotel luxury sheets microfiber",
-          "deep pocket bed sheet set",
-          "wrinkle free bed sheets"
+          "wireless noise cancelling headphones",
+          "bluetooth on ear headphones 50 hour",
+          "affordable anc headphones",
+          "lightweight wireless headphones"
         ],
-        "image_keywords": "hotel bed sheets,white microfiber bedding,luxury pillow set",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "wireless headphones,over ear headphones,bluetooth audio",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/41lArSiD5hL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 8,
-        "score": 72,
-        "product": "Down Alternative Bed Pillows Queen Set of 2 Washable",
-        "category": "Bedding & Sleep",
+        "score": 65,
+        "product": "Down Alternative Queen Size Bed Pillow Set of 2 with Cotton Cover",
+        "category": "Home & Kitchen / Bedding",
         "platforms": [
           "amazon"
         ],
         "confidence": "high",
-        "reason": "Beckham Hotel Collection Pillows are #10 in Home & Kitchen bestsellers — hotel-branded down alternative pillow sets are the classic white-label dropshipping play with proven year-round demand spiking hard in Q4 gifting season for home upgraders and new homeowners.",
-        "price_range": "$24–$48",
-        "margin_estimate": "high",
-        "urgency": "Act within 5 days",
+        "reason": "Beckham Hotel Collection pillows at #9 in Home & Kitchen and OEKO-TEX branding driving demand — generic down-alternative pillow 2-packs with cotton covers and hotel positioning are easy to source and move well in Black Friday home goods bundles.",
+        "price_range": "$22–$45",
+        "margin_estimate": "medium",
+        "urgency": "Act within 7 days",
         "search_terms": [
-          "down alternative pillows queen",
-          "hotel pillow set of 2",
-          "soft bed pillow washable",
-          "back sleeper pillow"
+          "queen bed pillows set of 2",
+          "down alternative hotel pillows",
+          "soft sleeping pillow oeko tex",
+          "washable bed pillows"
         ],
-        "image_keywords": "white hotel pillow,bed pillow set,down alternative pillow",
+        "image_keywords": "white bed pillows,hotel pillows pair,down alternative pillow",
         "image_url": "https://images-na.ssl-images-amazon.com/images/I/61XtBANZuJL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 9,
-        "score": 70,
-        "product": "Smart Home Clock with Alexa Integration and Night Display",
-        "category": "Smart Home Accessories",
+        "score": 63,
+        "product": "4K UHD Smart TV Streaming Stick USB Plug-and-Play Voice Remote",
+        "category": "Electronics / Streaming",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Amazon Echo Spot (#12 in Electronics, #9 in Home & Kitchen) appearing in BOTH category bestseller lists signals that compact smart alarm clock displays are gift-of-the-year items — third-party smart clock displays, charging docks, and smart speaker stands are dropshippable accessories in the sweet spot price range.",
-        "price_range": "$22–$55",
+        "reason": "Roku Streaming Stick (#7) and Fire TV Stick 4K Plus (#20) both ranking confirms the streaming device category is a Black Friday staple — third-party Android TV sticks with voice remote at a lower price point can serve budget-conscious shoppers.",
+        "price_range": "$28–$55",
         "margin_estimate": "medium",
         "urgency": "Act within 5 days",
         "search_terms": [
-          "smart alarm clock display",
-          "alexa compatible clock",
-          "nightstand smart clock",
-          "digital smart home clock"
+          "4k streaming stick tv",
+          "android tv stick voice remote",
+          "plug play smart tv dongle",
+          "wifi streaming device tv"
         ],
-        "image_keywords": "smart alarm clock,digital display clock,nightstand clock",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "streaming stick,tv remote dongle,smart tv device",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81jLRWNrTXL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 10,
-        "score": 68,
-        "product": "Slim 2-Slice Long Slot Toaster with Wide Bread Slots",
-        "category": "Kitchen Appliances",
+        "score": 60,
+        "product": "Single Serve K-Cup Pod Compatible Coffee Maker with Removable Reservoir",
+        "category": "Home & Kitchen / Coffee",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "The bella Fits-Anywhere 2-Slice Slim Toaster at #11 in Home & Kitchen shows strong gifting demand for compact, aesthetic kitchen appliances — slim toasters in neutral colorways (oat, beige, cream) are trending on TikTok's #KitchenAesthetic and sourceable from white-label manufacturers at solid margins.",
-        "price_range": "$28–$55",
+        "reason": "Keurig K-Express at #11 in Home & Kitchen shows strong gifting demand for single-serve coffee makers — white-label K-Cup compatible pod brewers in the $35–$65 range are ideal for dropshippers targeting kitchen gift buyers.",
+        "price_range": "$35–$65",
         "margin_estimate": "medium",
         "urgency": "Act within 7 days",
         "search_terms": [
-          "slim 2 slice toaster",
-          "compact toaster long slot",
-          "aesthetic kitchen toaster",
-          "small toaster countertop"
+          "single serve coffee maker k cup",
+          "pod coffee machine compact",
+          "small coffee brewer kitchen",
+          "k cup compatible coffee maker"
         ],
-        "image_keywords": "slim kitchen toaster,compact toaster,aesthetic appliance",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zZ0tSkfHL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "single serve coffee maker,pod coffee machine,compact coffee brewer",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xuVr0CPbL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 11,
-        "score": 65,
-        "product": "Gallery Wall Picture Frame Set 11x14 with Mat Black",
-        "category": "Home Decor",
+        "score": 57,
+        "product": "Smart Alarm Clock Display with Alexa-Compatible Speaker Night Mode",
+        "category": "Home & Kitchen / Smart Home",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "The upsimples 11x14 picture frame at #12 in Home & Kitchen confirms that gallery wall framing kits and multi-frame sets are strong Q4 gifting purchases — multi-pack photo frame sets in black and natural wood tones are lightweight, dropshippable, and driven by #GalleryWall TikTok content with hundreds of millions of views.",
-        "price_range": "$20–$45",
+        "reason": "Amazon Echo Spot charting in both Electronics and Home & Kitchen top 11 confirms the smart bedside alarm clock speaker niche is surging this holiday season — non-branded smart clock speakers with ambient display and Bluetooth are freely dropshippable.",
+        "price_range": "$30–$60",
         "margin_estimate": "medium",
-        "urgency": "Act within 7 days",
+        "urgency": "Act within 10 days",
         "search_terms": [
-          "gallery wall picture frame set",
-          "black photo frame 11x14",
-          "multi frame wall set",
-          "picture frame with mat"
+          "smart alarm clock speaker",
+          "bedside digital clock display",
+          "smart clock night mode",
+          "alexa compatible alarm clock"
         ],
-        "image_keywords": "gallery wall frames,black picture frame,photo wall display",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Si2QlAb3L._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "smart alarm clock,bedside display clock,digital smart speaker",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 12,
-        "score": 62,
-        "product": "Portable Apple AirTag-Compatible Keychain Holder and Accessories",
-        "category": "Tracking & Accessories",
+        "score": 54,
+        "product": "Wired USB-C Earbuds with In-line Microphone and Volume Control",
+        "category": "Electronics / Audio",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Apple AirTag 2nd Gen is #3 in Electronics bestsellers — AirTag accessories like silicone holders, keychain cases, wallet holders, and luggage loops are openly dropshippable, source cheaply, and represent an enormous accessory market with guaranteed demand when the parent device is a top-3 bestseller.",
-        "price_range": "$12–$30",
-        "margin_estimate": "high",
-        "urgency": "Act within 3 days",
+        "reason": "Apple EarPods USB-C variant at #15 in Electronics signals surging demand for wired USB-C earbuds as users transition from lightning — generic USB-C wired earbuds with mic are low-cost to source and ride this platform transition wave.",
+        "price_range": "$12–$28",
+        "margin_estimate": "medium",
+        "urgency": "Act within 10 days",
         "search_terms": [
-          "airtag keychain holder",
-          "airtag case silicone",
-          "airtag wallet holder",
-          "apple airtag accessories"
+          "usb c wired earbuds mic",
+          "type c earphones in ear",
+          "usb c headphones android",
+          "wired earbuds volume control"
         ],
-        "image_keywords": "airtag keychain case,silicone tracker holder,key finder accessory",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Qd9Z9caRL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "usb-c earbuds,wired earphones,in-ear headphones",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/513OSdW4elL._AC_UL300_SR300,200_.jpg"
       }
     ],
     "rising_fast": [
       {
         "rank": 1,
-        "score": 82,
-        "product": "Heart Rate Monitoring Fitness Ring with Sleep Tracking",
-        "category": "Health Wearables",
+        "score": 81,
+        "product": "Smart Ring Sizing Kit and Health Monitoring Wearable Ring",
+        "category": "Electronics / Wearables",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "The Oura Ring 5 Sizing Kit trending in Amazon Electronics signals that health-tracking smart rings are breaking into mainstream gifting — white-label fitness ring trackers from Asia-based suppliers are surging in search volume as buyers seek Oura alternatives at $40–$80.",
-        "signal": "Oura Ring 5 Sizing Kit entering Amazon Electronics Top 20 during peak gifting season signals category-wide interest surge",
-        "price_range": "$35–$85",
+        "reason": "The OURA Ring 5 sizing kit appearing in Amazon bestsellers is a leading indicator of explosive smart ring category growth, with TikTok health-tracking content driving consumer education ahead of purchase.",
+        "signal": "OURA Ring 5 sizing kit in Amazon Electronics top 20 during peak gifting week = category is breaking mainstream",
+        "price_range": "$45–$130",
         "margin_estimate": "high",
-        "image_keywords": "smart fitness ring,health ring tracker,wearable ring device",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61hDZx1bOoL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "smart ring health,wearable ring tracker,fitness ring device",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61HAkWN1-LL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 2,
-        "score": 78,
-        "product": "Stainless Steel 24oz Insulated Water Bottle with FreeSip Spout",
-        "category": "Hydration & Drinkware",
+        "score": 76,
+        "product": "Ceramic-Lined Triple Wall Insulated Travel Tumbler 40oz Flip Straw",
+        "category": "Home & Kitchen / Drinkware",
         "platforms": [
-          "amazon"
+          "amazon",
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "Owala FreeSip at #2 in Home & Kitchen shows the 24oz single-serve water bottle segment is gaining on the 40oz tumbler, suggesting demand is spreading across multiple bottle formats and sizes — perfect timing for dropshippers to list 24oz and 32oz alternatives.",
-        "signal": "Owala FreeSip 24oz rising alongside Stanley 40oz tumbler indicates multi-format drinkware demand explosion",
-        "price_range": "$20–$40",
+        "reason": "HydroJug Traveler's ceramic lining feature is appearing in top 1 Home & Kitchen, signaling that ceramic-lined tumblers are the next evolution of the Stanley/Owala wave and are accelerating fast.",
+        "signal": "HydroJug Traveler #1 Home & Kitchen with ceramic lining differentiation = new product feature wave beginning",
+        "price_range": "$30–$58",
         "margin_estimate": "high",
-        "image_keywords": "insulated water bottle,stainless steel bottle,sip spout bottle",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51SbWPkLSRL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "ceramic lined tumbler,insulated water bottle,flip straw lid",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 3,
-        "score": 75,
-        "product": "LED Smart Alarm Clock Display for Nightstand with USB Charging Port",
-        "category": "Smart Home & Bedroom",
+        "score": 71,
+        "product": "Compact HD Streaming Stick with Long Range Wi-Fi Voice Remote",
+        "category": "Electronics / Streaming",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Echo Spot's dual bestseller appearance (Electronics AND Home & Kitchen) shows the compact smart display category is breaking out — budget-priced LED smart alarm clocks with USB charging ports capture buyers who want the aesthetic without the smart speaker price.",
-        "signal": "Amazon Echo Spot trending in two separate category bestseller lists simultaneously on Black Friday weekend",
-        "price_range": "$22–$48",
+        "reason": "Both Roku Streaming Stick and Fire TV Stick HD (newest model) appearing simultaneously in Electronics top 10 signals the compact streaming device segment is accelerating into the holiday buying window.",
+        "signal": "Two competing streaming sticks in Electronics top 10 simultaneously during Black Friday = category surge",
+        "price_range": "$28–$52",
         "margin_estimate": "medium",
-        "image_keywords": "LED alarm clock,digital bedroom clock,USB charging clock",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 4,
-        "score": 72,
-        "product": "Wireless Bluetooth On-Ear Headphones with 50-Hour Battery",
-        "category": "Personal Audio",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "medium",
-        "reason": "Both Beats Solo 4 (#4) and Beats Studio Pro (#18) appearing in the same Electronics bestseller list proves that over-ear headphones with long battery life are surging as premium holiday gifts — white-label alternatives with 40-50hr battery claims are trending on TikTok unboxing channels.",
-        "signal": "Two Beats headphone SKUs simultaneously in Amazon Electronics Top 20 on Cyber Weekend confirms category explosion",
-        "price_range": "$30–$75",
-        "margin_estimate": "medium",
-        "image_keywords": "wireless headphones,on-ear bluetooth headphones,folding headphones",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51kJvfwJSWL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 5,
-        "score": 69,
-        "product": "Compact 4K UHD Streaming Device with Voice Search Remote",
-        "category": "Home Entertainment",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "medium",
-        "reason": "Three separate streaming devices (Roku Stick, Fire TV HD, Fire TV 4K Plus) are all in the Amazon Electronics bestsellers simultaneously, suggesting cable-cutting is accelerating — accessories like universal streaming remotes, cable management, and TV mount systems are rising fast.",
-        "signal": "Three distinct streaming device SKUs in Amazon Top 20 on Black Friday weekend indicates category-wide buying frenzy",
-        "price_range": "$25–$60",
-        "margin_estimate": "medium",
-        "image_keywords": "streaming device remote,TV stick accessories,universal TV remote",
+        "image_keywords": "streaming stick hdmi,tv streaming device,voice remote stick",
         "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CBWyQfKhL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 6,
-        "score": 65,
-        "product": "Aesthetic Neutral-Tone Kitchen Appliance Set (Toaster + Kettle Bundle)",
-        "category": "Aesthetic Kitchen Appliances",
+        "rank": 4,
+        "score": 67,
+        "product": "GentleSoft Christmas-Themed Fleece Blanket Gift Set for Women",
+        "category": "Home & Kitchen / Holiday Gifting",
+        "platforms": [
+          "amazon",
+          "tiktok"
+        ],
+        "confidence": "medium",
+        "reason": "Holiday-themed cozy blankets with gift-positioning copy (Bedsure #8) are rising fast heading into the December gift-giving window, powered by TikTok 'gift for mom' content.",
+        "signal": "Holiday-branded cozy blanket in Amazon Home top 8 during Black Friday week = gifting surge beginning",
+        "price_range": "$22–$40",
+        "margin_estimate": "high",
+        "image_keywords": "christmas blanket gift,holiday fleece throw,cozy gift blanket",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lQ6usyNEL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 5,
+        "score": 63,
+        "product": "Smart 8.7-Inch HD Display Bedside Speaker with Spatial Audio",
+        "category": "Electronics / Smart Home",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "The bella Fits-Anywhere Slim Toaster in Oatmilk colorway appearing at #11 in Home & Kitchen signals that the neutral/aesthetic kitchen appliance trend is hitting mainstream Amazon buyers — bundling toasters with matching electric kettles in oat/cream tones is a rising TikTok-driven gifting strategy.",
-        "signal": "Slim aesthetic toaster in trend-forward Oatmilk colorway hitting Amazon Home & Kitchen Top 15 on Cyber Weekend",
-        "price_range": "$35–$80",
+        "reason": "Amazon Echo Show 8 newest model in both Electronics and Home & Kitchen top 6 reflects accelerating smart display adoption, creating demand for affordable third-party smart display alternatives.",
+        "signal": "Echo Show 8 newest model appearing in two category bestseller lists simultaneously = consumer segment expanding",
+        "price_range": "$55–$110",
         "margin_estimate": "medium",
-        "image_keywords": "aesthetic kitchen appliance,neutral toaster,oat cream kitchen set"
+        "image_keywords": "smart home display,touchscreen speaker,bedside smart screen",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/6103YGqRMjL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 6,
+        "score": 59,
+        "product": "Oeko-Tex Certified Lightweight Breathable Microfiber Sheet Set 4-Piece",
+        "category": "Home & Kitchen / Bedding",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "medium",
+        "reason": "Both a premium hotel-brand sheet set and Amazon Basics version ranking simultaneously in Home & Kitchen top 10 suggests the OEKO-TEX certified breathable sheet niche is rising fast as consumers discover the certification.",
+        "signal": "Two different price-tier microfiber sheet sets both in Home & Kitchen top 10 = category breadth expanding",
+        "price_range": "$24–$48",
+        "margin_estimate": "medium",
+        "image_keywords": "microfiber bed sheets,oeko tex bedding,breathable sheet set",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL300_SR300,200_.jpg"
       }
     ],
     "buy_soon": [
       {
         "rank": 1,
-        "score": 70,
-        "product": "Silicone Protective Case Set for Apple Watch Series 12 with Band",
-        "category": "Smartwatch Accessories",
+        "score": 72,
+        "product": "Portable Electric Spin Scrubber with Extendable Handle and 4 Interchangeable Brush Heads",
+        "category": "Home & Kitchen / Cleaning",
         "platforms": [
-          "amazon"
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "Apple Watch Series 12 and Apple Watch SE 3 are both in Amazon Electronics bestsellers, and recipients of these watches on Christmas Day will immediately search for replacement bands and protective cases — a massive accessory demand wave hits December 26 through January.",
-        "predicted_peak": "3–4 weeks (post-Christmas gifting surge Dec 26–Jan 15)",
-        "watch_signal": "Monitor Amazon Watch Accessories category rank and Apple Watch band search volume on Google Trends",
-        "image_keywords": "apple watch band,smartwatch case,silicone watch protector",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YX4bH7zaL._AC_UL300_SR300,200_.jpg"
+        "reason": "TikTok cleaning content drives massive seasonal spikes for electric scrubbers in December and January — this product consistently trends post-holiday when people clean and redecorate after gift season.",
+        "predicted_peak": "3–5 weeks",
+        "watch_signal": "Monitor TikTok #cleantok and #electricscrubber view counts for 10M+ weekly aggregate",
+        "image_keywords": "electric spin scrubber,bathroom cleaning brush,cordless scrubber",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 2,
-        "score": 68,
-        "product": "New Year Fitness Resistance Band Set with Workout Guide",
-        "category": "Fitness & Wellness",
+        "score": 69,
+        "product": "Heated Massage Gun Deep Tissue Percussion with 6 Attachments Carrying Case",
+        "category": "Health & Wellness / Recovery",
         "platforms": [
+          "tiktok",
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Post-holiday New Year's resolution fitness buying surge is the most predictable retail wave of the year — resistance bands, yoga mats, and home gym accessories spike violently in January and are sourced cheaply with high margins.",
-        "predicted_peak": "4–5 weeks (January 1–20 New Year resolution fitness wave)",
-        "watch_signal": "Track Google Trends for 'resistance bands' and 'home workout equipment' in late December",
-        "image_keywords": "resistance band set,home workout equipment,fitness loop bands",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61hDZx1bOoL._AC_UL300_SR300,200_.jpg"
+        "reason": "Post-holiday New Year fitness resolutions drive a predictable January surge in recovery tools — massage guns are still not saturated at the $40–$80 generic tier and have strong TikTok visual appeal.",
+        "predicted_peak": "4–6 weeks",
+        "watch_signal": "Watch Amazon Movers & Shakers in Sports & Outdoors for percussion massager entries in December",
+        "image_keywords": "percussion massage gun,deep tissue massager,recovery tool attachments",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/618C8GA55KL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 3,
         "score": 66,
-        "product": "Portable iPhone 15/16 USB-C MagSafe-Compatible Wireless Charger Stand",
-        "category": "Charging Accessories",
+        "product": "LED Light Therapy Face Mask Rechargeable Red Blue Light Skincare Device",
+        "category": "Beauty & Personal Care / Skincare",
         "platforms": [
-          "amazon"
+          "tiktok"
         ],
         "confidence": "medium",
-        "reason": "Apple's USB-C ecosystem dominance (EarPods, AirTag, AirPods Pro all USB-C) signals that USB-C and MagSafe accessories are set to explode as millions of new iPhone and Apple Watch owners received gifts and immediately need charging solutions.",
-        "predicted_peak": "2–3 weeks (Christmas Day through January 10)",
-        "watch_signal": "Monitor 'magsafe charger stand' and 'usb-c wireless charger' on Google Shopping trends",
-        "image_keywords": "magsafe charger stand,wireless charging pad,iPhone charging dock",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL300_SR300,200_.jpg"
+        "reason": "LED face masks are a recurring TikTok beauty viral product and January skincare resolution content will push this category into another surge cycle in 3–5 weeks.",
+        "predicted_peak": "3–5 weeks",
+        "watch_signal": "Monitor #ledmask and #skincaredevice TikTok hashtag views and skincare influencer unboxings",
+        "image_keywords": "led face mask,light therapy skincare,red light beauty device",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DxWxvCwlL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 4,
         "score": 63,
-        "product": "Valentine's Day Personalized Photo Frame Multi-Pack Set",
-        "category": "Home Decor & Gifts",
+        "product": "Resistance Band Set 11-Piece with Door Anchor and Exercise Guide Home Gym",
+        "category": "Sports & Outdoors / Fitness",
         "platforms": [
+          "tiktok",
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Picture frames are already in Amazon Home & Kitchen Top 15 — the same photo frame category will spike again for Valentine's Day gifting in February, and dropshippers who prep now with personalized/heart-themed variants will capture early search traffic.",
-        "predicted_peak": "6–8 weeks (Valentine's Day prep surge late January)",
-        "watch_signal": "Monitor 'valentines day photo frame' Google Shopping query volume starting January 1",
-        "image_keywords": "valentines photo frame,heart picture frame,personalized gift frame",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Si2QlAb3L._AC_UL300_SR300,200_.jpg"
+        "reason": "New Year fitness resolution buying traditionally peaks late December through January, and resistance band sets are a perennial top-seller in the home gym category with high dropship margin.",
+        "predicted_peak": "4–7 weeks",
+        "watch_signal": "Track Google Shopping search volume for 'resistance bands set home gym' in mid-December",
+        "image_keywords": "resistance band set,home gym bands,workout exercise bands",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KCbJGpAFL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 5,
-        "score": 61,
-        "product": "Cordless Electric Spin Scrubber with 4 Brush Heads and Extension Arm",
-        "category": "Home Cleaning Tools",
+        "score": 60,
+        "product": "Cordless Rechargeable LED Desk Lamp with Wireless Charging Pad and USB Port",
+        "category": "Home & Kitchen / Office",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Post-holiday home cleaning always drives a January spending wave and electric spin scrubbers are among TikTok's most viral cleaning products — #CleanTok content with this product generates tens of millions of views and drives impulse purchase conversions.",
-        "predicted_peak": "4–6 weeks (New Year cleaning surge January)",
-        "watch_signal": "Track #CleanTok TikTok views for electric scrubbers and Google Trends for 'spin scrubber'",
-        "image_keywords": "electric spin scrubber,bathroom cleaning tool,cordless scrubber brush",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
+        "reason": "Post-holiday home office setup content drives demand for multi-function desk lamps in January — the wireless charging + lamp combo is in a sweet spot of utility and giftability.",
+        "predicted_peak": "4–6 weeks",
+        "watch_signal": "Monitor Amazon Movers & Shakers in Home Office for wireless charging desk lamp entries",
+        "image_keywords": "led desk lamp,wireless charging lamp,touch control desk light",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 6,
-        "score": 59,
-        "product": "Sunrise Alarm Clock with Sunrise Simulation and FM Radio",
-        "category": "Sleep & Wellness",
-        "platforms": [
-          "amazon"
-        ],
-        "confidence": "medium",
-        "reason": "Smart alarm clocks (Echo Spot trending now) will be followed by a January wellness spending wave — sunrise simulation alarm clocks are a rising sleep wellness trend on TikTok's #SleepTok community and have 2-3x higher search volume in January due to seasonal affective disorder awareness.",
-        "predicted_peak": "4–5 weeks (January wellness shopping season)",
-        "watch_signal": "Track 'sunrise alarm clock' on Google Trends and TikTok search volume in first two weeks of January",
-        "image_keywords": "sunrise alarm clock,light therapy clock,bedside wake up light",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 7,
         "score": 57,
-        "product": "Weighted Blanket 15lbs with Cooling Breathable Cover",
-        "category": "Sleep & Wellness",
+        "product": "Stainless Steel Insulated Lunch Box Bento Container with 4 Compartments Leak Proof",
+        "category": "Home & Kitchen / Food Storage",
         "platforms": [
-          "amazon"
-        ],
-        "confidence": "medium",
-        "reason": "Throw blankets are already trending (#8 Home & Kitchen) and the adjacent weighted blanket category will spike during January's self-care and sleep wellness spending surge that follows holiday stress — a highly giftable product with strong New Year wellness positioning.",
-        "predicted_peak": "4–6 weeks (January self-care and wellness wave)",
-        "watch_signal": "Monitor 'weighted blanket' Google Shopping and Amazon Best Sellers rank movement in Home & Kitchen",
-        "image_keywords": "weighted blanket,cooling blanket cover,heavy throw blanket",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 8,
-        "score": 54,
-        "product": "Portable Neck Massager with Heat and Multiple Intensity Levels",
-        "category": "Wellness & Personal Care",
-        "platforms": [
+          "tiktok",
           "amazon"
         ],
         "confidence": "low",
-        "reason": "Post-holiday stress and New Year self-care spending creates a predictable January spike for personal massagers — neck massagers with heat are a consistent TikTok wellness viral product and can be sourced at high margins without brand restriction issues.",
-        "predicted_peak": "5–7 weeks (New Year self-care and wellness January peak)",
-        "watch_signal": "Track 'neck massager heat' on TikTok and Google Shopping — look for rising video views on #MassageTok",
-        "image_keywords": "neck massager heat,portable massage device,electric neck massager",
+        "reason": "Back-to-routine content in January consistently drives meal prep and lunch container sales — insulated stainless bento boxes are photogenic for TikTok and have good margins.",
+        "predicted_peak": "5–7 weeks",
+        "watch_signal": "Watch #mealprep and #lunchbox TikTok hashtag surges and Google Trends 'meal prep containers' in January",
+        "image_keywords": "stainless bento box,insulated lunch container,meal prep box",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61BvUSJGiwL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 7,
+        "score": 54,
+        "product": "Portable Neck and Shoulder Heating Pad with Adjustable Temperature and Auto Shutoff",
+        "category": "Health & Wellness / Pain Relief",
+        "platforms": [
+          "tiktok"
+        ],
+        "confidence": "low",
+        "reason": "Winter cold weather + post-holiday stress consistently drives neck heating pad demand in December–January — TikTok wellness content makes this category a rising buy-soon opportunity.",
+        "predicted_peak": "3–6 weeks",
+        "watch_signal": "Monitor #neckpain #heatpad TikTok content for viral inflection and Amazon subcategory bestseller entries",
+        "image_keywords": "neck heating pad,shoulder heat wrap,electric heating pad",
         "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 8,
+        "score": 51,
+        "product": "Personalized Custom Acrylic Photo Night Light USB Powered Gift Box",
+        "category": "Home & Kitchen / Novelty Gifting",
+        "platforms": [
+          "tiktok"
+        ],
+        "confidence": "low",
+        "reason": "Valentine's Day is 11 weeks out and custom personalized light gifts are a TikTok staple for early-mover dropshippers — sourcing now gives 4–6 weeks of lead time before the holiday surge.",
+        "predicted_peak": "7–10 weeks",
+        "watch_signal": "Watch #valentinesdaygifts TikTok content volume starting mid-December and Google Trends 'personalized gifts for him/her'",
+        "image_keywords": "acrylic night light custom,personalized photo lamp,led photo gift",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/618C8GA55KL._AC_UL300_SR300,200_.jpg"
       }
     ],
     "categories_to_watch": [
       {
-        "category": "Health & Wellness Wearables",
+        "category": "Smart Wearables / Health Rings",
         "momentum": "exploding",
-        "reason": "Oura Ring 5, Apple Watch SE 3, and Apple Watch Series 12 all trending simultaneously signals a wearable health tech supercycle — smart rings and health trackers are the defining gift of 2026 and accessory markets are wide open."
+        "reason": "OURA Ring 5 sizing kit in Amazon Electronics top 20 during Black Friday signals category has crossed mainstream adoption threshold — smart rings are the next wearable wave after smartwatches"
       },
       {
-        "category": "Insulated Drinkware & Hydration",
+        "category": "Insulated Drinkware / Tumblers",
         "momentum": "exploding",
-        "reason": "Stanley #1 and Owala #2 in Home & Kitchen on Black Friday weekend confirms insulated tumblers remain the defining lifestyle product of this era — multi-format demand (40oz, 24oz, 32oz) is expanding the total addressable market for white-label dropshippers."
+        "reason": "Three separate insulated drinkware brands (HydroJug, Stanley, Owala) occupy top 3 slots in Home & Kitchen simultaneously, confirming this is the dominant home goods gifting category this holiday season"
       },
       {
-        "category": "Smart Home Displays & AI Speakers",
-        "momentum": "exploding",
-        "reason": "Amazon Echo Dot, Echo Spot, Echo Show 5, Echo Show 8, Echo Dot Max all trending simultaneously represents a historic smart home adoption wave — accessories and complementary products for this ecosystem are prime dropshipping targets."
-      },
-      {
-        "category": "Personal Audio (Wireless & Wired)",
+        "category": "Portable Bluetooth Audio / Speakers & Earbuds",
         "momentum": "rising",
-        "reason": "Five distinct audio products in Amazon Electronics Top 20 (AirPods Pro 3, AirPods 5, EarPods USB-C, Beats Solo 4, Beats Studio Pro, JBL Go 4) signal that audio is THE premium gift category of Q4 2026 — the alternative and accessory market is massive."
+        "reason": "JBL Go 4, Sony WH-CH520, Beats Solo 4, Beats Studio Pro, Apple EarPods, AirPods 5, AirPods Pro 3 all in Electronics top 20 — audio gifting is at a cyclical peak"
       },
       {
-        "category": "Cozy Home Textiles (Bedding, Blankets, Pillows)",
+        "category": "Home Bedding & Comfort Textiles",
         "momentum": "rising",
-        "reason": "Sheet sets, throw blankets, and down alternative pillows are all in Home & Kitchen Top 15 during peak gifting season — the cozy home aesthetic is a durable multi-year trend amplified by #CozySzn and #HomeDecor TikTok content."
+        "reason": "Sheet sets, pillow sets, and throw blankets each holding multiple positions across Home & Kitchen top 10 indicates holiday home refresh and gifting demand is surging in the comfort textile category"
       },
       {
-        "category": "Aesthetic Kitchen Appliances",
+        "category": "Compact Streaming Devices",
         "momentum": "rising",
-        "reason": "Slim, colorway-forward kitchen appliances (bella toaster in Oatmilk) breaking into Amazon Top 15 signals that kitchen aesthetics are becoming a mainstream gifting category driven by TikTok's #KitchenAesthetic with enormous white-label opportunity."
+        "reason": "Both Roku and Fire TV Stick HD are ranking simultaneously in Electronics top 10 during Black Friday, confirming cord-cutting streaming device gifting is a dominant seasonal trend"
       },
       {
-        "category": "Home Decor & Gallery Wall",
+        "category": "New Year Fitness & Recovery Tools",
         "momentum": "rising",
-        "reason": "Picture frames and wall decor landing in Amazon Home & Kitchen Top 15 during gifting season reflects durable demand for home personalization products — a category with consistent January and February secondary peaks for Valentine's gifting."
+        "reason": "Pre-holiday signal strength for fitness categories will convert to January sales surges — percussion massagers, resistance bands, and home gym tools are reliable buy-soon opportunities"
+      },
+      {
+        "category": "Smart Home Displays & Speakers",
+        "momentum": "rising",
+        "reason": "Echo Dot, Echo Show 5, Echo Show 8, Echo Spot all ranking in multiple category bestseller lists signals smart home display adoption is accelerating, creating spillover demand for affordable third-party alternatives"
       }
     ],
     "avoid": [
       {
         "rank": 1,
-        "product_type": "Apple AirPods Pro 3 / AirPods 5 / Apple Branded Audio Products",
-        "reason": "Heavily branded Apple products cannot be dropshipped — counterfeits risk account bans, authentic units require authorized reseller status, and retail margins are under 5%. The brand owns the demand entirely; there is no white-label entry point."
+        "product_type": "Apple AirPods Pro 3 / AirPods 5 and all Apple-branded audio products",
+        "reason": "Heavily branded Apple products cannot be legally dropshipped, have zero margin room (MAP pricing enforced), and are dominated by Apple's own retail and authorized resellers — no entry point for a dropshipper"
       },
       {
         "rank": 2,
-        "product_type": "Apple iPad 11-inch and Apple Watch Series 12 (branded hardware)",
-        "reason": "Major Apple hardware in the $250–$600 range requires authorized retailer agreements, has zero dropshipping margin from any legitimate supplier, and Amazon/eBay aggressively removes unauthorized Apple hardware listings. Avoid completely."
+        "product_type": "Apple AirTag 2nd Generation and Apple Watch Series 12 / SE 3",
+        "reason": "All Apple hardware is brand-locked, requires authorized reseller status, is MAP-price controlled, and has zero dropship margin — Apple occupies 6 of the top 20 Electronics slots but is completely inaccessible to independent dropshippers"
       },
       {
         "rank": 3,
-        "product_type": "55-inch Class LED 4K UHD Smart Television",
-        "reason": "Oversized and extremely heavy product — freight shipping costs eliminate all margin, return logistics are prohibitively expensive, and the market is dominated by established big-box retailers (Walmart, Best Buy, Costco) who can't be competed with on price or logistics."
+        "product_type": "INSIGNIA 50-inch 4K UHD Smart Fire TV / Large Screen Televisions",
+        "reason": "Large-screen TVs are oversized/heavy products with prohibitive dropshipping freight costs, razor-thin retail margins (1–3%), high damage-in-transit rates, and are dominated by big-box retailers — this category destroys dropship economics entirely"
       },
       {
         "rank": 4,
-        "product_type": "Amazon Alexa/Echo Branded Smart Speakers and Displays",
-        "reason": "Amazon's own branded smart home devices (Echo Dot, Echo Show, Echo Spot) cannot be sourced for dropshipping and Amazon actively suppresses third-party listings that mimic their products — focus on accessories and complementary products instead."
+        "product_type": "Amazon Echo Dot / Echo Show / Fire TV Stick and all Amazon-branded smart home devices",
+        "reason": "Amazon's own branded hardware (Echo, Fire TV, Blink) is sold at or below cost as a customer acquisition tool — Amazon will always undercut any reseller on price, making these impossible to dropship at margin"
       },
       {
         "rank": 5,
-        "product_type": "Blink Home Security Subscription Plan Products",
-        "reason": "Subscription-based digital products (Blink Plus Plan) are non-physical, non-dropshippable, and entirely platform-dependent — zero opportunity for independent dropshippers and require proprietary system integration."
+        "product_type": "Blink Plus Plan Monthly Subscription and any software/subscription-based digital products",
+        "reason": "Digital subscription services and software plans cannot be physically dropshipped, have no tangible inventory, and require platform partnership agreements — not a viable dropshipping product type"
+      },
+      {
+        "rank": 6,
+        "product_type": "Apple iPad 11-inch and high-ticket branded tablets above $400",
+        "reason": "Branded tablets are MAP-controlled, legally require authorized reseller status, and the $400+ price point creates unacceptable chargeback and return risk for dropshippers — a single return destroys multiple weeks of profit"
       }
     ],
-    "market_insights": "Today is Black Friday / Cyber Monday weekend 2026 — the single highest purchase-intent window of the entire year. The Amazon data reveals a market dominated by three converging gift themes: Apple ecosystem products (AirPods, AirTag, Apple Watch), smart home AI devices (Echo ecosystem sweeping multiple categories), and cozy lifestyle goods (Stanley tumblers, fleece blankets, premium bedding). For dropshippers, the key opportunity is not in competing with the branded bestsellers themselves, but in capturing the accessory halo effect — every Apple Watch sold today creates a buyer for watch bands next week; every streaming device sold creates demand for HDMI accessories; every Oura Ring sold creates a market for ring holders and health tracking supplements. The smart dropshipper moves on accessories and alternatives NOW, not on the branded items themselves.\n\nLooking 3–6 weeks ahead, the January wellness spending wave is as reliable as clockwork: resistance bands, sunrise alarm clocks, cordless scrubbers, weighted blankets, and personal massagers will all spike as New Year's resolutions drive self-improvement spending. Dropshippers who build out these listings in the next 7–10 days will have optimized product pages, early reviews, and established ad campaigns ready to capture the January traffic surge. The TikTok-to-Amazon flywheel continues to be the strongest discovery engine for impulse lifestyle products — prioritize products that have strong visual demonstration potential in short-form video and that have clear 'before and after' use cases that content creators can easily replicate.",
-    "data_quality_note": "Input data contained only Amazon Bestseller lists for Electronics and Home & Kitchen categories with no TikTok trending data, Google Trends queries, or Amazon Movers & Shakers data provided — all recommendations are extrapolated from Amazon category signals only, and TikTok platform labels reflect known cross-platform trends for these product types rather than directly observed TikTok data."
+    "market_insights": "Today is Black Friday 2026, the single highest-demand 24-hour period of the year for e-commerce. The Amazon bestseller data reveals two dominant gifting themes: (1) personal audio and wearables — where Apple, Sony, Beats, and JBL are absorbing massive branded demand — and (2) home comfort and drinkware — where Stanley, HydroJug, and Owala are validating enormous generic-brand opportunity. Dropshippers should focus immediately on the unbranded equivalents of the insulated tumbler, fleece throw blanket, and noise-cancelling headphone categories, where search intent is proven but no single brand has a lock. The emergence of OURA Ring 5 in top 20 Electronics during this peak week is a rare leading signal — smart rings are transitioning from early adopter to mass market in real time.\n\nLooking 4–8 weeks forward, the January fitness-resolution and home-refresh cycles are locked in as near-certainties. Dropshippers who source massage guns, resistance band sets, LED skincare devices, and electric cleaning tools NOW — before the January influencer wave hits — will capture the first-mover margin advantage. The data is sparse on TikTok-specific SKU-level signals this cycle, so rely on category-level validation from Amazon combined with hashtag monitoring for confirmation. Prioritize products in the $25–$80 sweet spot where shipping economics work, gifting urgency is high, and no single brand has cornered the market.",
+    "data_quality_note": "TikTok-specific product SKU and view-count data was absent from this scrape — all TikTok platform signals in this analysis are inferred from Amazon bestseller co-occurrence patterns and known category-level TikTok virality history; direct TikTok trending product confirmation should be independently verified before committing to large inventory buys."
   },
   "raw_sample": [
     {
-      "name": "blink plus plan with monthly auto-renewal",
+      "name": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid Feature, Bluetooth Headphones, Spatial Audio, USB-C Charging",
       "rank": 1,
       "rating": "4.4",
-      "price": "$11.99",
+      "price": "$149.00",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL300_SR300,200_.jpg",
       "category": "Electronics",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid Feature, Bluetooth Headphones, Spatial Audio, USB-C Charging",
+      "name": "blink plus plan with monthly auto-renewal",
       "rank": 2,
       "rating": "4.4",
-      "price": "$149.00",
+      "price": "$11.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
       "category": "Electronics",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -594,10 +612,21 @@
       "platform": "amazon"
     },
     {
-      "name": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Metallic Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+      "name": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life — Silver",
       "rank": 4,
+      "rating": "4.7",
+      "price": "$379.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Q-vahOT9L._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Metallic Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+      "rank": 5,
       "rating": "4.6",
-      "price": "$79.99",
+      "price": "$14900",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/51kJvfwJSWL._AC_UL300_SR300,200_.jpg",
       "category": "Electronics",
@@ -605,30 +634,8 @@
       "platform": "amazon"
     },
     {
-      "name": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life — Blue",
-      "rank": 5,
-      "rating": "4.7",
-      "price": "$399.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61aPY8odPSL._AC_UL300_SR300,200_.jpg",
-      "category": "Electronics",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi - Free & Live Local News, Sports",
-      "rank": 6,
-      "rating": "4.6",
-      "price": "$19.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CBWyQfKhL._AC_UL300_SR300,200_.jpg",
-      "category": "Electronics",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "Apple Watch SE 3 GPS 40mm Smartwatch | Starlight Aluminum Case, Sand Sport Band - S/M. Fitness + Sleep + Cycle Tracking, Heart Rate, Vitals, Safety",
-      "rank": 7,
+      "rank": 6,
       "rating": "4.7",
       "price": "$179.00",
       "review_count": null,
@@ -638,30 +645,19 @@
       "platform": "amazon"
     },
     {
-      "name": "Apple EarPods Headphones with USB-C Plug, Wired Ear Buds with Built-in Remote to Control Music, Phone Calls, and Volume",
-      "rank": 8,
-      "rating": "4.5",
+      "name": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi - Free & Live Local News, Sports",
+      "rank": 7,
+      "rating": "4.6",
       "price": "$19.00",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/513OSdW4elL._AC_UL300_SR300,200_.jpg",
-      "category": "Electronics",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Apple Watch Series 12 GPS 42mm Smartwatch | Light Gold Aluminum Case, Sand Sport Band - S/M. Health + Fitness + Sleep Tracking, Heart Rate, Safety",
-      "rank": 10,
-      "rating": "4.7",
-      "price": "$299.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YX4bH7zaL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CBWyQfKhL._AC_UL300_SR300,200_.jpg",
       "category": "Electronics",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
       "name": "Amazon Echo Dot (5th gen), Vibrant sounding speaker, Great for bedrooms, dining rooms and offices, Designed for Alexa+, Charcoal",
-      "rank": 11,
+      "rank": 9,
       "rating": "4.7",
       "price": "$39.99",
       "review_count": null,
@@ -671,30 +667,8 @@
       "platform": "amazon"
     },
     {
-      "name": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
-      "rank": 12,
-      "rating": "4.5",
-      "price": "$44.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg",
-      "category": "Electronics",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Amazon Fire TV Stick 4K Plus with AI-powered Fire TV Search, Wi-Fi 6, stream hundreds of thousands of movies and shows, free & live TV, find shows faster with Alexa+",
-      "rank": 13,
-      "rating": "4.6",
-      "price": "$29.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51pibu9eVoL._AC_UL300_SR300,200_.jpg",
-      "category": "Electronics",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "Amazon Fire TV Stick HD (newest model), free & live TV, Alexa Voice Remote, powered by the TV, effortless setup, find shows faster with Alexa+",
-      "rank": 14,
+      "rank": 10,
       "rating": "4.2",
       "price": "$15.99",
       "review_count": null,
@@ -704,12 +678,56 @@
       "platform": "amazon"
     },
     {
+      "name": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
+      "rank": 11,
+      "rating": "4.5",
+      "price": "$44.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple Watch Series 12 GPS 42mm Smartwatch | Light Gold Aluminum Case, Sand Sport Band - S/M. Health + Fitness + Sleep Tracking, Heart Rate, Safety",
+      "rank": 12,
+      "rating": "4.7",
+      "price": "$299.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YX4bH7zaL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
       "name": "JBL Go 4 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy bass, 7-Hour Built-in Battery, Made in Part with Recycled Materials (Black)",
-      "rank": 15,
+      "rank": 13,
       "rating": "4.6",
       "price": "$31.95",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
+      "rank": 14,
+      "rating": "4.5",
+      "price": "$149.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61u-OaDSfQL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple EarPods Headphones with USB-C Plug, Wired Ear Buds with Built-in Remote to Control Music, Phone Calls, and Volume",
+      "rank": 15,
+      "rating": "4.5",
+      "price": "$19.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/513OSdW4elL._AC_UL300_SR300,200_.jpg",
       "category": "Electronics",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -726,30 +744,19 @@
       "platform": "amazon"
     },
     {
-      "name": "INSIGNIA 55-inch Class F50 Series LED 4K UHD Smart Fire TV with Alexa Voice Remote (NS-55F501NA26)",
+      "name": "Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Microphone, Black | Comfortable Lightweight Design, Up to 50 Hrs Battery with Quick Charging, Multipoint Connection, Clear Calls, Swivel design",
       "rank": 17,
-      "rating": "4.3",
-      "price": "$16999",
+      "rating": "4.4",
+      "price": null,
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81jLRWNrTXL._AC_UL300_SR300,200_.jpg",
-      "category": "Electronics",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
-      "rank": 18,
-      "rating": "4.5",
-      "price": "$149.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61u-OaDSfQL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/41lArSiD5hL._AC_UL300_SR300,200_.jpg",
       "category": "Electronics",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
       "name": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation | Bluetooth Headphones, Personalized Spatial Audio, Live Translation, USB-C Charging Case, H2 Chip",
-      "rank": 19,
+      "rank": 18,
       "rating": "4.4",
       "price": "$129.00",
       "review_count": null,
@@ -759,30 +766,52 @@
       "platform": "amazon"
     },
     {
-      "name": "Amazon Echo Dot Max (newest model), Alexa speaker with room-filling sound and nearly 2x bass, Great for living rooms and medium-sized spaces, Designed for Alexa+, Graphite",
-      "rank": 20,
+      "name": "INSIGNIA 50\" Class F50 Series LED 4K UHD Smart Fire TV, Voice Remote with Alexa, Stream Live TV Without Cable",
+      "rank": 19,
       "rating": "4.3",
-      "price": "$49.99",
+      "price": "$149.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/713I4BW4fBL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81jLRWNrTXL._AC_UL300_SR300,200_.jpg",
       "category": "Electronics",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
-      "rank": 1,
-      "rating": "4.7",
-      "price": "$4491",
+      "name": "Amazon Fire TV Stick 4K Plus with AI-powered Fire TV Search, Wi-Fi 6, stream hundreds of thousands of movies and shows, free & live TV, find shows faster with Alexa+",
+      "rank": 20,
+      "rating": "4.6",
+      "price": "$29.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51M9tu3lpIL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51pibu9eVoL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe",
+      "rank": 1,
+      "rating": "4.6",
+      "price": "$26.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
+      "rank": 2,
+      "rating": "4.7",
+      "price": "$22.50",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/41fVlf8ZJyL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
       "name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Shy Marshmallow",
-      "rank": 2,
+      "rank": 3,
       "rating": "4.6",
       "price": "$22.79",
       "review_count": null,
@@ -793,7 +822,7 @@
     },
     {
       "name": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids & Teens, Deep Pockets, Easy-Fit, Extra Soft & Wrinkle Free Sheets, Oeko-Tex",
-      "rank": 3,
+      "rank": 4,
       "rating": "4.5",
       "price": "$17.49",
       "review_count": null,
@@ -803,19 +832,8 @@
       "platform": "amazon"
     },
     {
-      "name": "Amazon Basics Lightweight Super Soft Breathable Wrinkle-Resistant Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Queen, Bright White, Solid",
-      "rank": 5,
-      "rating": "4.5",
-      "price": "$13.93",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KCbJGpAFL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal",
-      "rank": 6,
+      "rank": 5,
       "rating": "4.2",
       "price": "$54.99",
       "review_count": null,
@@ -826,11 +844,22 @@
     },
     {
       "name": "Amazon Echo Show 8 (newest model), Vibrant HD 8.7\" display with spatial audio, Designed for Alexa+, Graphite",
-      "rank": 7,
+      "rank": 6,
       "rating": "4.2",
       "price": "$99.99",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/6103YGqRMjL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
+      "rank": 7,
+      "rating": "4.5",
+      "price": "$44.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -847,19 +876,8 @@
       "platform": "amazon"
     },
     {
-      "name": "Amazon Echo Spot, Great for nightstands, offices and kitchens, Smart alarm clock, Designed for Alexa+, Black",
-      "rank": 9,
-      "rating": "4.5",
-      "price": "$44.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61bA0fjrSXL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "Beckham Hotel Collection Bed Pillows Queen Size Set of 2 | Down Alternative Pillow for Back, Stomach or Side Sleepers, Washable, 100% Cotton Washable Cover, Comfy, 20x28, OEKO-TEX",
-      "rank": 10,
+      "rank": 9,
       "rating": "4.3",
       "price": "$37.87",
       "review_count": null,
@@ -869,8 +887,30 @@
       "platform": "amazon"
     },
     {
-      "name": "bella Fits-Anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
+      "name": "Amazon Basics Lightweight Super Soft Breathable Wrinkle-Resistant Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Queen, Bright White, Solid",
+      "rank": 10,
+      "rating": "4.5",
+      "price": "$13.93",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KCbJGpAFL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Black | 3 Brew Sizes, 42oz Removable Reservoir, Strong Brew Button Feature, Travel Mug Friendly, Works with All K-Cup Pods",
       "rank": 11,
+      "rating": "4.3",
+      "price": "$59.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xuVr0CPbL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "bella Fits-Anywhere™ 2-Slice Slim Toaster, Long Slot & Extra Wide, Oatmilk",
+      "rank": 12,
       "rating": "4.2",
       "price": "$14.99",
       "review_count": null,
@@ -880,23 +920,23 @@
       "platform": "amazon"
     },
     {
-      "name": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
-      "rank": 12,
-      "rating": "4.4",
-      "price": "$5.94",
+      "name": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
+      "rank": 13,
+      "rating": "4.7",
+      "price": "$11.49",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Si2QlAb3L._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61inGJMJlzL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.",
-      "rank": 13,
-      "rating": "4.7",
-      "price": "$5699",
+      "name": "Kitsch Satin Pillowcase With Zipper - Standard Size,  Aura | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow Case for Hair and Skin, Wrinkle-Free, Machine Washable",
+      "rank": 14,
+      "rating": "4.6",
+      "price": "$14.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Z401LjFFL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71nDc1YtcVL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -913,30 +953,8 @@
       "platform": "amazon"
     },
     {
-      "name": "Alpha Grillers Meat Thermometer Digital, Stocking Stuffers Gifts for Men | 1-2 Second Ultra-Fast Response Time, Bright Backlit Display, Waterproof (IP67), Pre-Calibrated & Ready to Use",
-      "rank": 16,
-      "rating": "4.8",
-      "price": "$11.69",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81QdFq6WSiL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bottom Magnets, Cute Lightweight Bathroom Curtain, Fits Standard Tub 72\" Length",
-      "rank": 17,
-      "rating": "4.5",
-      "price": "$8.49",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/7136-eapqKL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
       "name": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
-      "rank": 18,
+      "rank": 16,
       "rating": "4.6",
       "price": "$24.98",
       "review_count": null,
@@ -946,43 +964,54 @@
       "platform": "amazon"
     },
     {
-      "name": "Keurig K-Express Single Serve K-Cup Pod Coffee Maker, Black | 3 Brew Sizes, 42oz Removable Reservoir, Strong Brew Button Feature, Travel Mug Friendly, Works with All K-Cup Pods",
-      "rank": 19,
-      "rating": "4.3",
-      "price": "$59.99",
+      "name": "BISSELL Little Green Mini Portable Carpet Cleaner, 4075 | HydroRinse self-cleaning tool; 4-in. tough stain tool; upholstery & car detailing; Tea Green color",
+      "rank": 17,
+      "rating": "4.5",
+      "price": "$79.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xuVr0CPbL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Zg+lIkXeL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Breathable Dirt-proof Bed Mattress Cover Washable for Home, Bedroom, Hotel (White)",
-      "rank": 20,
-      "rating": "4.6",
-      "price": "$22.78",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71tUP9hEL+L._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates",
-      "rank": 3,
+      "name": "Bedsure GentleSoft Sherpa Fleece Throw Blanket for Couch, Non-Heated, Thick & Warm Cozy Comfort Christmas Blanket for Winter Fall, Soft Fuzzy Plush Throw Gifts for Women Room Decor, Grey, 50x60 Inches",
+      "rank": 18,
       "rating": "4.7",
-      "price": "$209.00",
+      "price": "$15.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Pg7ofgYHL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/91pivOofzNL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
+      "rank": 19,
+      "rating": "4.4",
+      "price": "$5.94",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Si2QlAb3L._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Bedsure Fuzzy Fluffy Bubble Faux Fur Christmas Throw Blanket, Soft Plush Comfort Cozy Gifts for Women Men Birthday Holiday, Thick Fleece Minky Velvet Unique Cute Couch Bed Room Decor, Tie-dye Taupe",
+      "rank": 20,
+      "rating": "4.5",
+      "price": "$32.48",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/91HJeXmiufL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
       "name": "ZipString Aracna Glow-in-the-Dark Webshooter String Launcher Toy | With Travel Box & Fluorescent Strings, For Kids, Teens & Adults, Patented, Reloading, Durable, Superhero Web Shooting Action",
-      "rank": 4,
+      "rank": 2,
       "rating": "4.4",
-      "price": "$34.16",
+      "price": "$36.00",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/81n6MaTUelL._AC_UL300_SR300,200_.jpg",
       "category": "Toys & Games",
@@ -991,7 +1020,7 @@
     },
     {
       "name": "Disney Store Official Buzz Lightyear Interactive Talking Action Figure from Toy Story, Features 10+ English Phrases, Interacts with Other Figures and Toys",
-      "rank": 5,
+      "rank": 3,
       "rating": "4.7",
       "price": "$32.00",
       "review_count": null,
@@ -1001,30 +1030,19 @@
       "platform": "amazon"
     },
     {
-      "name": "Color Stack Challenge, Color Matching Game by Relatable | Fast Paced Puzzle Game for Parties & Family Game Night, Christmas Games, Includes 2 Racks, 50 Cards, 80 Rings",
-      "rank": 6,
-      "rating": "4.7",
-      "price": "$10.00",
+      "name": "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters Derpy | Slow-Flow Glitter Squishy Sensory Toys, Squeeze Stress Ball for Kids and Teens, Satisfying Sugar Squish Fidget",
+      "rank": 4,
+      "rating": "4.3",
+      "price": "$8.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81EDmcJkDSL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81ipB-3b6JL._AC_UL300_SR300,200_.jpg",
       "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Taba Squishy Making Kit for Kids - Squishies Craft Kits - Christmas Gifts | Kids Crafts - 8 9 10 11 12 Year Old Girl Birthday Gift - Kids Crafts - Arts and Crafts for Kid for 8-12 - Toys for Girls",
-      "rank": 7,
-      "rating": "4.2",
-      "price": "$23.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81y-GXnvBXL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "3Doodler Start+ Essentials 3D Pen Set for Kids & Families, Easy to Use, Learn from Home, Educational STEM Toy for Boys & Girls Ages 6+",
-      "rank": 8,
+      "name": "3Doodler Start+ 3D Pen for Kids, Easy to Use Educational Toy for Ages 6+ | Birthday & Christmas Gift for Boys & Girls | No Hot Parts | Arts & Crafts STEM Toy | Cordless & Rechargeable",
+      "rank": 5,
       "rating": "4.4",
       "price": "$39.99",
       "review_count": null,
@@ -1034,12 +1052,45 @@
       "platform": "amazon"
     },
     {
+      "name": "Taba Squishy Making Kit for Kids - Squishies Craft Kits - Christmas Gifts | Kids Crafts - 8 9 10 11 12 Year Old Girl Birthday Gift - Kids Crafts - Arts and Crafts for Kid for 8-12 - Toys for Girls",
+      "rank": 6,
+      "rating": "4.2",
+      "price": "$23.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81y-GXnvBXL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+ | No-limit scalable builds, hands-on magnet polarity fun, family group play, quick assemble & store, shape & color recognition",
+      "rank": 7,
+      "rating": "4.8",
+      "price": "$27.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/91OfXhIP9AL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
       "name": "Emotional Support Pals Cheez-It Plush by Relatable, Secret Santa Gifts | Cheez-It Plush and Cute Stuff, Stocking Stuffers for Teens, Gift Ideas for All Ages, Includes 5 Plushies with Carrying Basket",
-      "rank": 9,
+      "rank": 8,
       "rating": "4.8",
       "price": "$16.99",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/71YYqeEf13L._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Color Stack Challenge, Color Matching Game by Relatable | Fast Paced Puzzle Game for Parties & Family Game Night, Christmas Games, Includes 2 Racks, 50 Cards, 80 Rings",
+      "rank": 9,
+      "rating": "4.7",
+      "price": "$10.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81EDmcJkDSL._AC_UL300_SR300,200_.jpg",
       "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -1056,56 +1107,23 @@
       "platform": "amazon"
     },
     {
-      "name": "Crayola Super Tips Marker Set 100ct, Bulk Washable Markers, Holiday Gift | Stocking Stuffers, Fine Point Markers, Teacher Must Haves, Back to School Supplies for Kids & Adults, Art Supplies, Ages 3+",
+      "name": "Shashibo DODECA Magnetic Puzzle Cube, Stress Relief Fidget Toy | 100+ Possible Shapes, Sensory Fidget Toy For Adults & Kids, Fun Shape Shifting Puzzle Box For All Ages",
       "rank": 11,
-      "rating": "4.8",
-      "price": "$19.59",
+      "rating": "4.6",
+      "price": "$16.49",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81wIEVU2CxL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Qyq4i4lmL._AC_UL300_SR300,200_.jpg",
       "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "LEGO Snowman Ornaments 40812 | Christmas Craft, Building Toys, Girls & Boys, Ages 6+, Christmas Tree Decoration with Hanging Rings, 168 pieces",
+      "name": "YLL Mini Karaoke Machine Kids, Christmas Birthday Gifts for Girls Ages 3-12 | 2 Rechargeable Wireless Mics, 5 Magic Voices, Portable Bluetooth Speaker, Home Family Party Singing Toys 4,5,6,7,8+ Years Old",
       "rank": 12,
-      "rating": "4.8",
-      "price": "$10.29",
+      "rating": "4.6",
+      "price": "$18.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71mUU78SAJL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "LeapFrog Learning Friends 100 Words Book",
-      "rank": 13,
-      "rating": "4.8",
-      "price": null,
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71wQb2LWUkL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "PicassoTiles 100 Piece Magnetic Tiles, Clear 3D Building Blocks for Kids 3+ | No-limit scalable builds, hands-on magnet polarity fun, family group play, quick assemble & store, shape & color recognition",
-      "rank": 14,
-      "rating": "4.8",
-      "price": "$27.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/91OfXhIP9AL._AC_UL300_SR300,200_.jpg",
-      "category": "Toys & Games",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Cupkin Christmas Sticker Book + 8 Coloring Pages | 300+ Holiday Stickers | Original Lay-Flat Sticker Book | Christmas Stickers | 100% Hand Drawn | Christmas Crafts for Kids 3-5 | Stocking Stuffer",
-      "rank": 15,
-      "rating": "4.8",
-      "price": "$12.73",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81nKxKdhHtL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/915QiaccDGL._AC_UL300_SR300,200_.jpg",
       "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
