@@ -1,599 +1,822 @@
 {
-  "generated_at": "2026-12-05T16:51:10.069312+00:00",
+  "generated_at": "2026-12-06T16:51:03.576051+00:00",
   "stats": {
-    "total_products_scraped": 79,
+    "total_products_scraped": 119,
     "by_platform": {
-      "amazon": 79
+      "amazon": 119
     }
   },
   "analysis": {
     "buy_now": [
       {
         "rank": 1,
-        "score": 91,
-        "product": "Korean Hydrogel Collagen Deep Face Mask (Overnight Treatment, 4-Pack)",
-        "category": "Beauty & Personal Care / Korean Skincare",
+        "score": 88,
+        "product": "JBL Go 4 Ultra-Portable Waterproof Bluetooth Speaker",
+        "category": "Portable Audio",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "BIODANCE Bio-Collagen masks dominate Amazon Beauty top 3 during peak holiday gifting season; Korean skincare hydrogel masks are TikTok's most viral beauty format and 'glass skin' content is at a yearly content peak in December 2026. Gift set positioning + stocking stuffer angle makes this a 3–4 week window of maximum sell-through.",
-        "price_range": "$22–$38 retail",
-        "margin_estimate": "high",
-        "urgency": "Act within 5 days",
+        "reason": "JBL Go series dominates compact speaker sales during holiday gifting season (#8 Amazon bestseller), and portable waterproof speakers are perennial TikTok gifting content. Price point is perfect for dropship margin with minimal returns.",
+        "price_range": "$35–$55",
+        "margin_estimate": "medium",
+        "urgency": "Act within 3 days — holiday window closing fast",
         "search_terms": [
-          "hydrogel collagen face mask",
-          "Korean glass skin mask",
-          "overnight hydrating face mask",
-          "BIODANCE mask dupe"
+          "waterproof bluetooth speaker",
+          "portable speaker gift",
+          "JBL mini speaker",
+          "compact outdoor speaker"
         ],
-        "image_keywords": "hydrogel face mask,Korean skincare,collagen sheet",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ubxqzNGIL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "portable bluetooth speaker,waterproof speaker,compact audio device",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 2,
-        "score": 89,
-        "product": "Dual-Textured Exfoliating Toner Pads with AHA/BHA (70-Count Korean Skincare)",
-        "category": "Beauty & Personal Care / Korean Skincare",
+        "score": 85,
+        "product": "YISHU 6Ft Surge Protector Power Strip with 8 Outlets and 4 USB Ports",
+        "category": "Home & Office Electronics",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "Medicube toner pads sit at Amazon Beauty #2 with proven review velocity; AHA/BHA exfoliation pads are a TikTok skincare staple with consistent 'skin cycling' content driving ongoing demand. White-label equivalents are widely available from Korean OEM suppliers with strong margin.",
-        "price_range": "$18–$32 retail",
+        "reason": "Generic surge protectors with multi-outlet and USB combo are extremely dropship-friendly — white-label equivalents are widely available, priced in sweet spot, and rank #20 in Amazon Electronics during peak gifting season. High repeat demand from students and home office buyers.",
+        "price_range": "$22–$38",
         "margin_estimate": "high",
-        "urgency": "Act within 7 days",
+        "urgency": "Act within 5 days",
         "search_terms": [
-          "AHA BHA toner pads exfoliating",
-          "Korean pore toner pads",
-          "dual texture exfoliation pads",
-          "skin cycling pads"
+          "surge protector with USB ports",
+          "power strip flat plug",
+          "dorm room power strip",
+          "multi outlet extension cord"
         ],
-        "image_keywords": "toner pads,exfoliating skincare,Korean beauty",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Mcspt-6AL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "power strip USB ports,surge protector outlets,flat plug extension cord",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51OrfSnTVwL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 3,
-        "score": 87,
-        "product": "Hydrocolloid Acne Pimple Patches Overnight Spot Treatment (36-Count)",
-        "category": "Beauty & Personal Care / Acne Treatment",
+        "score": 83,
+        "product": "40oz Insulated Stainless Steel Water Bottle with Flip Straw Lid and Handle",
+        "category": "Drinkware & Hydration",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "Mighty Patch holds Amazon Beauty #5 with thousands of reviews signaling durable demand, and hydrocolloid patches remain TikTok's most recommended skincare hack year-round with millions of 'before and after' views. Lightweight, unbranded equivalents dropship at extremely high margin from Asian suppliers.",
-        "price_range": "$12–$22 retail",
+        "reason": "HydroJug Traveler 40oz holds #1 in Home & Kitchen — the 40oz insulated tumbler category is proven year-round but spikes heavily in December as a gift. White-label equivalents allow high margins without brand risk.",
+        "price_range": "$28–$45",
         "margin_estimate": "high",
-        "urgency": "Act within 7 days",
+        "urgency": "Act within 3 days — peak gift buying window",
         "search_terms": [
-          "hydrocolloid pimple patches",
-          "overnight acne patches",
-          "pimple stickers face",
-          "zit patches"
+          "40oz insulated water bottle",
+          "flip straw water bottle",
+          "large insulated tumbler",
+          "stainless steel water bottle handle"
         ],
-        "image_keywords": "pimple patches,acne spot treatment,hydrocolloid dots",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/619GVXIlhjL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "insulated water bottle handle,40oz tumbler straw,stainless steel drinkware",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51rnEI9emNL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 4,
-        "score": 85,
-        "product": "Candle Warmer Lamp with Dimmable Timer and Dual Replacement Bulbs",
-        "category": "Home & Kitchen / Home Décor",
+        "score": 81,
+        "product": "JBL Tune 530BT Wireless On-Ear Bluetooth Headphones",
+        "category": "Audio / Headphones",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "GODONLIF candle warmer lamp (#20 Amazon H&K) is gaining fast during peak candle gifting season in December; TikTok 'cozy home' and 'aesthetic room decor' content featuring candle warmers consistently generates 10M+ combined views in Q4. The timer and dimmable features are strong differentiators at an ideal $25–$55 price point.",
-        "price_range": "$28–$55 retail",
-        "margin_estimate": "high",
-        "urgency": "Act within 5 days — peak holiday window",
+        "reason": "JBL Tune 530BT (2026 model) at #13 in Electronics signals strong gifting momentum — on-ear wireless headphones under $50 are a top-tier dropship product because they photograph well, ship light, and have massive TikTok unboxing appeal.",
+        "price_range": "$38–$65",
+        "margin_estimate": "medium",
+        "urgency": "Act within 4 days",
         "search_terms": [
-          "candle warmer lamp dimmable",
-          "wax melt warmer lamp with timer",
-          "aesthetic candle warmer gift",
-          "home decor candle lamp"
+          "wireless on-ear headphones",
+          "JBL bluetooth headphones",
+          "over ear headphones gift",
+          "lightweight headphones long battery"
         ],
-        "image_keywords": "candle warmer lamp,cozy home decor,dimmable bulb lamp",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/810vcJJDrkL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "on-ear wireless headphones,bluetooth headphones black,foldable audio headset",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71bxgOa0vCL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 5,
-        "score": 83,
-        "product": "Satin Pillowcase Set of 2 with Envelope Closure for Hair and Skin (Queen/Standard)",
-        "category": "Home & Kitchen / Bedding Accessories",
+        "score": 79,
+        "product": "Oura Ring Sizing Kit (Smart Ring Health Tracker Accessory)",
+        "category": "Wearable Health Tech",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "Bedsure and Kitsch satin pillowcases appear at Amazon H&K #11 and #16 simultaneously, confirming category saturation at brand level but massive unbranded opportunity; TikTok hair care creators consistently recommend satin pillowcases for frizz reduction with millions of monthly impressions. Easy to dropship, lightweight, high perceived value.",
-        "price_range": "$18–$34 retail",
+        "reason": "Oura Ring 5 Sizing Kit at #10 in Electronics signals massive consumer interest in smart rings — a category exploding in 2026. Dropshippers can target white-label smart ring alternatives that ride this trend without Apple or Oura brand restrictions.",
+        "price_range": "$45–$120",
         "margin_estimate": "high",
-        "urgency": "Act within 10 days",
+        "urgency": "Act within 7 days",
         "search_terms": [
-          "satin pillowcase for hair",
-          "silk-like pillowcase queen",
-          "anti-frizz satin pillow cover",
-          "smooth pillowcase skin care"
+          "smart ring health tracker",
+          "sleep tracker ring",
+          "fitness ring wearable",
+          "smart ring 2026"
         ],
-        "image_keywords": "satin pillowcase,silky bedding,hair care sleep",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81q1ZzJPW8L._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "smart health ring,wearable fitness ring,slim ring tracker",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61HAkWN1-LL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 6,
-        "score": 81,
-        "product": "Portable Mini Carpet and Upholstery Spot Cleaner with Self-Cleaning Hose (1.5L Tank)",
-        "category": "Home & Kitchen / Floor Care",
+        "score": 77,
+        "product": "Roku Streaming Stick HD with Voice Remote",
+        "category": "Streaming & Smart TV Devices",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "BISSELL Little Green occupies Amazon H&K #13 at a ~$100 price point, confirming strong consumer demand; TikTok 'cleaning transformation' and 'car detailing' content featuring compact spot cleaners routinely goes viral in Q4 when holiday hosting drives deep-cleaning behavior. Unbranded versions available from $18–$30 landed cost.",
-        "price_range": "$45–$85 retail",
+        "reason": "Streaming sticks at #7 in Electronics during December are a proven gift category — while Roku itself is branded, white-label Android TV sticks and HDMI streaming dongles can ride this search traffic at better margins.",
+        "price_range": "$25–$50",
         "margin_estimate": "medium",
-        "urgency": "Act within 10 days",
+        "urgency": "Act within 5 days",
         "search_terms": [
-          "portable spot carpet cleaner",
-          "mini upholstery cleaner machine",
-          "car interior spot cleaner",
-          "compact stain remover machine"
+          "streaming stick for TV",
+          "HDMI streaming device",
+          "android TV stick",
+          "4K streaming dongle"
         ],
-        "image_keywords": "portable carpet cleaner,spot cleaning machine,upholstery stain remover",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Zg+lIkXeL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "streaming stick HDMI,TV streaming device remote,compact media player",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CBWyQfKhL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 7,
-        "score": 79,
-        "product": "GentleSoft Fleece Throw Blanket 50x60 for Couch (Christmas Holiday Gift)",
-        "category": "Home & Kitchen / Bedding & Throws",
-        "platforms": [
-          "amazon",
-          "tiktok"
-        ],
-        "confidence": "high",
-        "reason": "Bedsure fleece throw at Amazon H&K #9 with Christmas and gift positioning signals peak seasonal demand through December 25; cozy blanket unboxing and gift content is thriving on TikTok right now making this a 2–3 week maximum opportunity before post-Christmas demand drops sharply.",
-        "price_range": "$22–$42 retail",
-        "margin_estimate": "medium",
-        "urgency": "Act within 3 days — Christmas cutoff approaching",
-        "search_terms": [
-          "soft fleece throw blanket gift",
-          "cozy couch blanket Christmas",
-          "plush throw blanket women gift",
-          "super soft throw blanket"
-        ],
-        "image_keywords": "fleece throw blanket,cozy couch,soft white blanket",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lQ6usyNEL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 8,
-        "score": 77,
-        "product": "Insulated 40oz Wide-Mouth Water Bottle with Flip Straw Lid and Handle (Cup Holder Compatible)",
-        "category": "Home & Kitchen / Drinkware",
-        "platforms": [
-          "amazon",
-          "tiktok"
-        ],
-        "confidence": "high",
-        "reason": "HydroJug Traveler and Stanley Quencher both occupy top-2 Amazon H&K positions confirming massive proven category demand; large tumbler gifting is a perennial December TikTok trend with 'water bottle haul' and 'hydration girl' content peaking. Source unbranded 40oz insulated tumblers to ride category tailwinds without brand restrictions.",
-        "price_range": "$24–$48 retail",
-        "margin_estimate": "medium",
-        "urgency": "Act within 7 days",
-        "search_terms": [
-          "40oz insulated water bottle handle",
-          "large tumbler straw lid",
-          "cup holder compatible tumbler",
-          "leak proof flip straw bottle"
-        ],
-        "image_keywords": "insulated tumbler bottle,flip straw lid,40oz water bottle",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 9,
         "score": 75,
-        "product": "Under-Eye Collagen Peptide Hydrogel Patches for Puffiness and Wrinkles (60-Count)",
-        "category": "Beauty & Personal Care / Eye Care",
+        "product": "Queen Size 4-Piece Cooling Breathable Bed Sheet Set Deep Pocket",
+        "category": "Bedding",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "BIODANCE Hydrogel Eye Patches at Amazon Beauty #7 show strong review velocity in gifting season; TikTok 'get ready with me' and 'self-care routine' content features eye patches as a photogenic hero product driving impulse purchases. Lightweight, low shipping cost, and high perceived value make this ideal for dropshipping.",
-        "price_range": "$16–$32 retail",
+        "reason": "Sheet sets hold #5 in Home & Kitchen — bedding is a classic dropship winner because it ships flat, photographs beautifully, and has zero seasonality cliff. The 'cooling/breathable' angle adds a premium search hook.",
+        "price_range": "$28–$55",
         "margin_estimate": "high",
         "urgency": "Act within 7 days",
         "search_terms": [
-          "under eye collagen patches",
-          "hydrogel eye mask puffiness",
-          "Korean eye patches wrinkles",
-          "depuffing eye patches"
+          "cooling bed sheets queen",
+          "deep pocket sheet set",
+          "breathable microfiber sheets",
+          "hotel luxury bed sheets"
         ],
-        "image_keywords": "under eye patches,hydrogel eye mask,collagen skincare",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jB74Wpd5L._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "queen bed sheet set,cooling bedding folded,microfiber bed linen",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/813JS2zoiPL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 10,
+        "rank": 8,
         "score": 73,
-        "product": "Top-Fill Cool Mist Ultrasonic Humidifier with Auto Shut-Off (2.5L, Quiet 25dB)",
-        "category": "Home & Kitchen / Air Quality",
+        "product": "Cozy Fleece Throw Blanket 50x60 for Couch and Home Decor",
+        "category": "Home Textiles & Decor",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "high",
-        "reason": "Levoit humidifier at Amazon H&K #15 confirms strong December demand driven by indoor heating season and dry winter air; TikTok 'bedroom aesthetic' and 'baby nursery setup' content featuring humidifiers drives discovery among gift buyers. Top-fill design is a sellable feature differentiator vs. older models.",
-        "price_range": "$32–$60 retail",
-        "margin_estimate": "medium",
-        "urgency": "Act within 10 days",
+        "reason": "Throw blankets rank #8 in Home & Kitchen in early December — the perfect gift item with massive TikTok cozy aesthetic content; white-label fleece blankets are abundantly sourceable and have excellent holiday margin.",
+        "price_range": "$22–$40",
+        "margin_estimate": "high",
+        "urgency": "Act within 3 days — final holiday push",
         "search_terms": [
-          "top fill humidifier bedroom",
-          "cool mist quiet humidifier",
-          "2.5L humidifier baby nursery",
-          "ultrasonic humidifier auto shutoff"
+          "soft throw blanket couch",
+          "cozy fleece blanket gift",
+          "christmas throw blanket",
+          "super soft blanket women"
         ],
-        "image_keywords": "cool mist humidifier,bedroom air humidifier,white ultrasonic humidifier",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71xIgTqSN6L._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "soft fleece throw blanket,cozy couch blanket white,plush home decor blanket",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71lQ6usyNEL._AC_UL300_SR300,200_.jpg"
       },
       {
-        "rank": 11,
-        "score": 70,
-        "product": "Velvet Non-Slip Space-Saving Slim Suit Hangers (30-Pack, Black)",
-        "category": "Home & Kitchen / Closet Organization",
+        "rank": 9,
+        "score": 71,
+        "product": "Life360 Tile Bluetooth Item Tracker Keychain Finder",
+        "category": "Personal Tracking Devices",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Amazon Basics slim velvet hangers at H&K #12 confirm consistent high-volume demand driven by post-holiday closet organization intentions; January closet cleanout searches begin in mid-December making this a strong bridge product through Q1 2027.",
-        "price_range": "$14–$26 retail",
+        "reason": "Bluetooth trackers at #11 in Electronics (non-Apple brand) signal that the AirTag competitor market is wide open — generic Bluetooth key finders in the $18–$35 range are prime dropship territory with zero brand conflict.",
+        "price_range": "$18–$35",
         "margin_estimate": "medium",
-        "urgency": "Act within 14 days",
+        "urgency": "Act within 5 days",
         "search_terms": [
-          "slim velvet non-slip hangers 30 pack",
-          "space saving suit hangers closet",
-          "black velvet hangers bulk",
-          "thin closet organizer hangers"
+          "bluetooth key finder tracker",
+          "item locator keychain",
+          "GPS tracker keys wallet",
+          "bluetooth tracker android"
         ],
-        "image_keywords": "velvet slim hangers,closet organization,black suit hangers",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/617+Wg+p7WL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "bluetooth key tracker,small item finder tag,keychain locator device",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81SYpSm0gNL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 10,
+        "score": 69,
+        "product": "Slim Velvet Non-Slip Space-Saving Clothes Hangers 50-Pack",
+        "category": "Closet Organization",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "medium",
+        "reason": "Velvet hangers ranking #10 in Home & Kitchen bestsellers shows sustained year-round demand — a low-drama, high-velocity dropship product that sells consistently to new homeowners, college students, and December bedroom reorganizers.",
+        "price_range": "$20–$32",
+        "margin_estimate": "medium",
+        "urgency": "Act within 10 days",
+        "search_terms": [
+          "velvet non slip hangers bulk",
+          "space saving hangers closet",
+          "slim hangers 50 pack",
+          "closet organizer hangers"
+        ],
+        "image_keywords": "velvet clothes hangers,slim closet hangers black,space saving hanger pack",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Cn1+lUraL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 11,
+        "score": 66,
+        "product": "11x14 Black Gallery Wall Picture Frame with Mat for 8x10 Photos",
+        "category": "Home Decor / Frames",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "medium",
+        "reason": "Picture frames at #9 in Home & Kitchen spike in December as people prepare holiday photo gifts — affordable frame multipacks are easy to source from generic suppliers and have strong gifting search volume.",
+        "price_range": "$18–$35",
+        "margin_estimate": "medium",
+        "urgency": "Act within 5 days",
+        "search_terms": [
+          "11x14 picture frame black",
+          "gallery wall frames set",
+          "photo frame with mat",
+          "modern wall picture frame"
+        ],
+        "image_keywords": "black picture frame wall,gallery wall photo frames,modern photo display frame",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Si2QlAb3L._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 12,
-        "score": 67,
-        "product": "Disposable Biodegradable Face Cleansing Towelettes XL Dry Wipes (50-Count)",
-        "category": "Beauty & Personal Care / Facial Cleansing",
+        "score": 63,
+        "product": "Yankee Candle Large Jar Scented Candle 22oz 150-Hour Burn",
+        "category": "Home Fragrance",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "medium",
-        "reason": "Clean Skin Club towelettes at Amazon Beauty #9 alongside two Neutrogena wipe SKUs confirms category breadth of demand; TikTok skincare 'clean girl aesthetic' routines frequently feature disposable face cloths as a hygiene upgrade over reusable washcloths, sustaining repeat-purchase demand.",
-        "price_range": "$12–$22 retail",
+        "reason": "Large-jar scented candles at #3 in Home & Kitchen in December are a gifting staple — while Yankee is branded, white-label soy candle alternatives in similar sizes and scent profiles can tap this massive seasonal demand.",
+        "price_range": "$22–$42",
         "margin_estimate": "medium",
-        "urgency": "Act within 14 days",
+        "urgency": "Act within 4 days — candles peak before Dec 15 for delivery",
         "search_terms": [
-          "disposable face towel wipes",
-          "biobased cleansing face cloth",
-          "dry face wipes skincare",
-          "single use face towelette"
+          "large scented jar candle gift",
+          "long burning candle 150 hour",
+          "luxury soy candle home",
+          "christmas candle gift"
         ],
-        "image_keywords": "disposable face towel,skincare cleansing wipe,white facial cloth",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Cn1ooILhL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "large jar scented candle,luxury home fragrance candle,candle glass jar flame",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qtzqR6oOL._AC_UL300_SR300,200_.jpg"
       }
     ],
     "rising_fast": [
       {
         "rank": 1,
-        "score": 84,
-        "product": "Salmon DNA PDRN Pink Collagen Overnight Jelly Gel Face Mask",
-        "category": "Beauty & Personal Care / Korean Skincare",
+        "score": 82,
+        "product": "Smart Ring Wearable Health Tracker (Non-Oura Brand Alternative)",
+        "category": "Wearable Health Tech",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "medium",
-        "reason": "Medicube's PDRN jelly mask is at Amazon Beauty #4 and 'salmon DNA skincare' is an exploding TikTok search term entering mainstream beauty culture in late 2026, signaling this ingredient trend is accelerating fast before full saturation.",
-        "signal": "Novel 'salmon DNA PDRN' ingredient term trending across TikTok skincare content and Amazon search autocomplete with accelerating review velocity",
-        "price_range": "$26–$46 retail",
+        "reason": "Oura Ring 5 Sizing Kit cracking Amazon Electronics Top 10 in December 2026 confirms smart rings have crossed mainstream adoption — white-label competitors are accelerating fast as consumers seek lower price entry points.",
+        "signal": "Oura Ring 5 Sizing Kit at #10 Amazon Electronics bestsellers — sizing kits only sell when product demand is massive",
+        "price_range": "$45–$110",
         "margin_estimate": "high",
-        "image_keywords": "jelly gel face mask,salmon PDRN skincare,Korean beauty pink mask",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61An0jiJFvL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "smart ring wearable,slim health tracker ring,minimalist ring sensor",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61HAkWN1-LL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 2,
-        "score": 80,
-        "product": "Dimmable Wax Melt Electric Candle Warmer with 24-Hour Cycle Timer",
-        "category": "Home & Kitchen / Home Fragrance",
+        "score": 78,
+        "product": "MagSafe Compatible Translucent Matte Protective iPhone Case",
+        "category": "Phone Accessories",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "medium",
-        "reason": "Candle warmer lamps are accelerating rapidly on TikTok 'cozy home' content as a safer candle alternative and Amazon Movers & Shakers signal shows rank climbing in Home & Kitchen in December 2026.",
-        "signal": "Amazon rank rise in Home & Kitchen top 20 combined with TikTok 'cozy home decor' content spike in first week of December 2026",
-        "price_range": "$28–$52 retail",
+        "reason": "iPhone 18 Pro Max cases appearing in Amazon Electronics Top 20 (#18) signals the new device cycle is in full consumer adoption, creating a massive window for generic MagSafe-compatible protective cases.",
+        "signal": "Third-party iPhone 18 Pro Max cases ranking in Amazon Top 20 — new phone cycle buying frenzy peak",
+        "price_range": "$18–$35",
         "margin_estimate": "high",
-        "image_keywords": "electric wax warmer lamp,dimmable home fragrance,cozy candle warmer",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/810vcJJDrkL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "magsafe phone case iphone,translucent matte phone case,military grade protective case",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61QBBf1CHiL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 3,
-        "score": 76,
-        "product": "Ceramic-Lined Triple-Wall Insulated Tumbler with Flip Straw and Built-In Handle (40oz)",
-        "category": "Home & Kitchen / Drinkware",
+        "score": 75,
+        "product": "JBL Go 5 IP68 Waterproof Drop-Proof Speaker with Ambient Edge Lighting",
+        "category": "Portable Audio",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "medium",
-        "reason": "HydroJug's ceramic-lined differentiator is rising fast at Amazon #1 as consumers shift from standard stainless steel to ceramic-lined for taste purity, creating a new sub-category to target before it becomes fully saturated.",
-        "signal": "Ceramic-lined tumbler keyword rising in Amazon search and showing in 'water bottle upgrade' TikTok video captions throughout November–December 2026",
-        "price_range": "$28–$52 retail",
+        "reason": "JBL Go 5 cracking the Amazon bestsellers list alongside the Go 4 (#8 and #17 simultaneously) shows the ultra-compact waterproof speaker category is exploding in December, with the newer ambient-lighting model rising fastest.",
+        "signal": "Two JBL Go models in Amazon Top 20 simultaneously — category saturation signal for competitors to enter adjacent space",
+        "price_range": "$40–$65",
         "margin_estimate": "medium",
-        "image_keywords": "ceramic lined tumbler,insulated water bottle handle,40oz flip straw",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL300_SR300,200_.jpg"
+        "image_keywords": "mini bluetooth speaker waterproof,ambient light portable speaker,compact outdoor speaker glowing",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/716d1HFuLLL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 4,
-        "score": 73,
-        "product": "Silicone Oven Mitts 2-Pack with Ribbed Grip and Extended Forearm Coverage",
-        "category": "Home & Kitchen / Kitchen Tools",
+        "score": 72,
+        "product": "40oz Stanley-Style Insulated Tumbler with Handle and Straw",
+        "category": "Drinkware",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "KitchenAid silicone oven mitts at Amazon H&K #19 during December holiday cooking season signals rising gifting demand that will peak Christmas week before dropping sharply in January.",
-        "signal": "December holiday baking and cooking content surge on TikTok driving kitchen accessories gifting searches on Amazon",
-        "price_range": "$16–$30 retail",
-        "margin_estimate": "medium",
-        "image_keywords": "silicone oven mitts pair,kitchen heat protection,ribbed grip oven gloves",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61inGJMJlzL._AC_UL300_SR300,200_.jpg"
+        "reason": "Stanley Quencher at #4 and HydroJug at #1 in Home & Kitchen signals the 40oz insulated tumbler form factor is now a commodity gift category with high white-label potential — generic versions are accelerating rapidly.",
+        "signal": "Two competing 40oz tumbler brands in Home & Kitchen Top 5 — category is in explosive commodity phase ideal for dropshippers",
+        "price_range": "$25–$45",
+        "margin_estimate": "high",
+        "image_keywords": "40oz insulated tumbler handle,stainless tumbler straw lid,large travel cup handle",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/41fVlf8ZJyL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 5,
-        "score": 70,
-        "product": "Oeko-Tex Certified Lightweight PEVA Shower Curtain Liner with Magnetic Bottom Weights",
-        "category": "Home & Kitchen / Bathroom",
+        "score": 68,
+        "product": "Echo Dot Smart Speaker Bedroom Bundle Accessories (Stand, Clock Mount, Cable Organizer)",
+        "category": "Smart Home Accessories",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Barossa Design's Oeko-Tex certified shower liner at Amazon H&K #14 reflects accelerating demand for chemical-free bathroom products as 'clean home' wellness content grows on TikTok and Pinterest.",
-        "signal": "Oeko-Tex and PEVA search terms rising in Amazon bathroom category as consumers replace PVC liners driven by wellness influencer content",
-        "price_range": "$14–$28 retail",
-        "margin_estimate": "medium",
-        "image_keywords": "clear PEVA shower liner,bathroom curtain liner,waterproof shower curtain",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/7136-eapqKL._AC_UL300_SR300,200_.jpg"
+        "reason": "Echo Dot 5th Gen at #15 in Amazon Electronics during holiday season signals massive smart speaker sales happening, creating a rising demand for aftermarket accessories that dropshippers can sell at better margins than the device itself.",
+        "signal": "Amazon Echo Dot #15 bestseller — accessory ecosystem demand always lags device sales by 2–4 weeks",
+        "price_range": "$15–$30",
+        "margin_estimate": "high",
+        "image_keywords": "echo dot stand accessory,smart speaker mount desk,alexa speaker cable organizer",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hNp8d9WvL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 6,
-        "score": 66,
-        "product": "Vanilla Cashmere Whipped Body Lotion with 24-Hour Shea Moisture (16oz)",
-        "category": "Beauty & Personal Care / Body Care",
+        "score": 65,
+        "product": "Owala-Style 12oz Insulated Coffee Tumbler for Iced Coffee",
+        "category": "Coffee & Beverage Accessories",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "medium",
-        "reason": "EOS Shea Better Body Lotion at Amazon Beauty #1 with 'vanilla cashmere' scent reflects accelerating gifting demand for affordable luxury body care, with TikTok 'body care routine' content making whipped lotions a trending format.",
-        "signal": "Vanilla-scented whipped body lotion rising rapidly in gift set searches and TikTok 'body care aesthetic' content peaking in December",
-        "price_range": "$14–$26 retail",
-        "margin_estimate": "medium",
-        "image_keywords": "whipped body lotion bottle,vanilla cream skincare,shea butter lotion",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/717UE93EdGL._AC_UL300_SR300,200_.jpg"
+        "reason": "Owala SmoothSip Coffee Tumbler appearing in Home & Kitchen bestsellers (#7) alongside water bottles confirms the insulated coffee tumbler sub-category is rising fast as a morning routine gift item in December.",
+        "signal": "Owala expanding into coffee tumbler SKUs ranking in Amazon Home & Kitchen Top 10 — signals white-label opportunity in adjacent category",
+        "price_range": "$22–$38",
+        "margin_estimate": "high",
+        "image_keywords": "insulated iced coffee tumbler,small travel coffee cup,reusable coffee mug lid",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/311JdFvhtVL._AC_UL300_SR300,200_.jpg"
       }
     ],
     "buy_soon": [
       {
         "rank": 1,
         "score": 72,
-        "product": "Gallery Wall Picture Frame Set (11x14 with 8x10 Mat Insert, Black, 4-Pack)",
-        "category": "Home & Kitchen / Wall Décor",
+        "product": "Cordless Electric Spin Scrubber with 4 Interchangeable Brush Heads and Extension Arm",
+        "category": "Home Cleaning Tools",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "upsimples picture frames at Amazon H&K #10 signal rising demand that will spike in January 2027 as consumers display holiday photos and New Year home refresh projects begin.",
+        "reason": "Post-holiday home cleaning products spike dramatically in January as people restart routines — electric spin scrubbers are a proven TikTok viral category and will peak 3–5 weeks after Christmas.",
         "predicted_peak": "3–5 weeks (early-to-mid January 2027)",
-        "watch_signal": "Monitor 'gallery wall ideas' hashtag on TikTok and Pinterest for January home décor refresh content surge",
-        "image_keywords": "black picture frame set,gallery wall frames,matted photo display",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Si2QlAb3L._AC_UL300_SR300,200_.jpg"
+        "watch_signal": "Monitor #CleanTok and #CleaningHacks on TikTok for spike in scrubber content starting December 26",
+        "image_keywords": "electric spin scrubber brush,cordless bathroom scrubber,extension arm cleaning tool",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 2,
         "score": 70,
-        "product": "Hotel Luxury Cooling Microfiber Bed Sheet Set 4-Piece Deep Pocket (Queen, White)",
-        "category": "Home & Kitchen / Bedding",
+        "product": "LED Light Therapy Face Mask with 7-Color Settings (Red Light Anti-Aging)",
+        "category": "Beauty & Skincare Devices",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Both Amazon Basics and premium sheet sets appear in Amazon H&K top 10 simultaneously, indicating a category about to get a major January 'new year bedroom reset' push on social platforms.",
-        "predicted_peak": "4–6 weeks (mid-January 2027)",
-        "watch_signal": "Watch for 'bedroom glow-up' and 'new year home refresh' content on TikTok in first two weeks of January",
-        "image_keywords": "white hotel bed sheets,deep pocket microfiber,queen bedding set",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL300_SR300,200_.jpg"
+        "reason": "New Year beauty resolutions drive a massive spike in at-home skincare devices every January — LED face masks are TikTok-viral, priced in the ideal $40–$90 dropship range, and have strong New Year 'new me' purchase intent.",
+        "predicted_peak": "2–4 weeks (New Year resolution buying spike)",
+        "watch_signal": "Track 'LED face mask' on Google Trends and TikTok — look for search acceleration after December 26",
+        "image_keywords": "LED light therapy face mask,red light skincare device,at-home beauty mask glowing",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71DxWxvCwlL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 3,
         "score": 68,
-        "product": "Reusable Insulated 12oz Coffee Tumbler with Smooth SmoothSip Slide Lid (Stainless Steel)",
-        "category": "Home & Kitchen / Coffee Drinkware",
+        "product": "Portable Mini Projector 1080p HD with WiFi and Bluetooth for Bedroom",
+        "category": "Home Entertainment",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "medium",
-        "reason": "Owala SmoothSip at Amazon H&K #8 targets the iced coffee commuter demographic and will peak with New Year resolution 'coffee at home' and 'save money on Starbucks' TikTok content in January.",
-        "predicted_peak": "3–5 weeks",
-        "watch_signal": "Monitor 'iced coffee at home' and 'coffee savings 2027' TikTok search volume in first week of January",
-        "image_keywords": "insulated coffee tumbler lid,stainless steel iced coffee cup,travel mug slider",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/311JdFvhtVL._AC_UL300_SR300,200_.jpg"
+        "reason": "Mini projectors trend heavily in January-February as people set up home entertainment spaces after holiday downtime — a proven TikTok bedroom aesthetic product with strong search volume in the $60–$120 range.",
+        "predicted_peak": "3–6 weeks",
+        "watch_signal": "Monitor 'mini projector bedroom' on TikTok and Amazon search trending terms",
+        "image_keywords": "mini portable projector bedroom,compact HD projector setup,projector home cinema wall",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 4,
         "score": 65,
-        "product": "Large 22oz Scented Soy-Blend Jar Candle for Home Fragrance (Balsam Cedar / Holiday Scent)",
-        "category": "Home & Kitchen / Home Fragrance",
+        "product": "Resistance Band Set with 5 Levels and Workout Guide for Home Gym",
+        "category": "Fitness Equipment",
         "platforms": [
           "amazon"
         ],
         "confidence": "medium",
-        "reason": "Yankee Candle Balsam & Cedar and MidSummer's Night both chart in Amazon H&K top 20, but post-holiday January clearance creates a window for unbranded premium-looking scented candles positioned around winter wellness rather than Christmas.",
-        "predicted_peak": "2–4 weeks post-Christmas (late December to January 2027)",
-        "watch_signal": "Watch TikTok 'winter self care' and 'cozy January' content to time rebranded candle inventory correctly",
-        "image_keywords": "large scented jar candle,home fragrance candle,cozy winter candle",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81y0P92PBEL._AC_UL300_SR300,200_.jpg"
+        "reason": "New Year fitness resolutions reliably drive resistance band searches to yearly peak in first two weeks of January — lightweight to ship, easy to dropship, and perennially viral on TikTok fitness content.",
+        "predicted_peak": "2–3 weeks (January 1–15 resolution spike)",
+        "watch_signal": "Track 'resistance bands' on Google Trends — will spike sharply at January 1",
+        "image_keywords": "resistance band workout set,colorful exercise bands five pack,home gym fitness bands",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/81m+NVSfqCL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 5,
         "score": 63,
-        "product": "Buildable Volumizing Lengthening Mascara for Full-Lash Definition (24-Hour Wear)",
-        "category": "Beauty & Personal Care / Eye Makeup",
+        "product": "Digital Alarm Clock with Wireless Charging Pad and USB Port for Nightstand",
+        "category": "Bedroom Electronics",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "medium",
-        "reason": "Maybelline Sky High Mascara at Amazon Beauty #6 signals high demand for affordable volumizing mascaras, and 'mascara collection' and 'drugstore makeup dupes' content on TikTok consistently drives this category into January.",
-        "predicted_peak": "2–4 weeks",
-        "watch_signal": "Track 'mascara dupe' and 'lengthening mascara' TikTok engagement rates in January 2027",
-        "image_keywords": "volumizing mascara wand,eye makeup lengthening,mascara tube closeup",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Q+MCFRkTL._AC_UL300_SR300,200_.jpg"
+        "reason": "Smart nightstand accessories trend upward in January as consumers organize their new gadgets from Christmas gifts — a compact, giftable item that benefits from the Echo Dot and smart home momentum currently visible in data.",
+        "predicted_peak": "3–5 weeks",
+        "watch_signal": "Watch Amazon 'nightstand accessories' and 'bedside organizer' category rank movements",
+        "image_keywords": "digital alarm clock wireless charging,nightstand charging station clock,bedside LED clock USB",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/618C8GA55KL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 6,
         "score": 61,
-        "product": "PEVA Waterproof Rustproof-Grommet Shower Curtain Liner with Magnetic Hem (Standard 72-Inch)",
-        "category": "Home & Kitchen / Bathroom",
+        "product": "Stainless Steel Insulated Lunch Box Container Set with 4 Compartments",
+        "category": "Kitchen & Food Storage",
+        "platforms": [
+          "amazon"
+        ],
+        "confidence": "medium",
+        "reason": "Back-to-work and meal prep resolutions in January create a reliable demand spike for premium lunch containers — the insulated/stainless format aligns with the drinkware trend momentum visible in current bestseller data.",
+        "predicted_peak": "2–4 weeks",
+        "watch_signal": "Monitor 'meal prep containers' and 'insulated lunch box' on Google Shopping trends",
+        "image_keywords": "stainless lunch box compartments,insulated food container set,bento meal prep box",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/51rnEI9emNL._AC_UL300_SR300,200_.jpg"
+      },
+      {
+        "rank": 7,
+        "score": 58,
+        "product": "Sunrise Alarm Clock with Wake-Up Light and FM Radio for Heavy Sleepers",
+        "category": "Sleep & Wellness",
         "platforms": [
           "amazon"
         ],
         "confidence": "low",
-        "reason": "Post-holiday bathroom refresh projects consistently drive liner replacement purchases in January, and Oeko-Tex positioning allows a premium price point for an otherwise commoditized product.",
-        "predicted_peak": "4–6 weeks (January 2027 home refresh wave)",
-        "watch_signal": "Monitor 'bathroom reset' and 'clean home 2027' content creators on TikTok and Pinterest",
-        "image_keywords": "waterproof shower curtain liner,clear PEVA magnetic hem,bathroom refresh",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/7136-eapqKL._AC_UL300_SR300,200_.jpg"
-      },
-      {
-        "rank": 7,
-        "score": 59,
-        "product": "Stainless Steel 32oz FreeSip Leakproof Water Bottle with Push-Button Lid and Carry Loop",
-        "category": "Home & Kitchen / Drinkware",
-        "platforms": [
-          "amazon",
-          "tiktok"
-        ],
-        "confidence": "medium",
-        "reason": "Owala FreeSip at Amazon H&K #3 anchors continued drinkware demand, and January 'hydration goals' and 'healthy new year' TikTok content will drive a fresh demand spike for mid-size water bottles after the 40oz holiday-gifting wave subsides.",
-        "predicted_peak": "3–5 weeks (January 2027 New Year health resolution peak)",
-        "watch_signal": "Track 'daily water intake challenge' and 'hydration goal 2027' TikTok posts starting December 26",
-        "image_keywords": "stainless steel water bottle 32oz,leakproof push button lid,carry loop bottle",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/411VuaxGFsL._AC_UL300_SR300,200_.jpg"
+        "reason": "Sleep wellness products trend in January as consumers tackle new routines — sunrise alarm clocks are a growing niche riding the broader sleep health wave and represent a defensible dropship product without major brand dominance.",
+        "predicted_peak": "4–6 weeks",
+        "watch_signal": "Track 'sunrise alarm clock' on TikTok WellnessTok and Amazon category rankings",
+        "image_keywords": "sunrise alarm clock light,wake up light simulator,sunrise lamp bedroom morning",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Qd9Z9caRL._AC_UL300_SR300,200_.jpg"
       },
       {
         "rank": 8,
-        "score": 57,
-        "product": "Collagen Peptide Firming Hydrogel Under-Eye Pad Treatment (Smile Line, 60 Count)",
-        "category": "Beauty & Personal Care / Eye Care",
+        "score": 55,
+        "product": "Portable Neck and Shoulder Massager with Heat and 4 Massage Nodes",
+        "category": "Personal Wellness Devices",
         "platforms": [
-          "amazon",
-          "tiktok"
+          "amazon"
         ],
         "confidence": "low",
-        "reason": "Eye patch skincare will get a 'new year skin refresh' boost in January as anti-aging content peaks on TikTok; 60-count bulk packs offer strong repurchase logic and subscription potential.",
-        "predicted_peak": "4–6 weeks",
-        "watch_signal": "Watch 'new year skincare routine 2027' TikTok creators for collagen eye patch mentions in first two weeks of January",
-        "image_keywords": "under eye collagen pad,hydrogel eye treatment,anti-aging eye patch",
-        "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jB74Wpd5L._AC_UL300_SR300,200_.jpg"
+        "reason": "Post-holiday stress relief products see a consistent January uptick as people return to work — neck massagers are a proven dropship category priced at $35–$80 with high perceived value and strong video content potential.",
+        "predicted_peak": "3–6 weeks",
+        "watch_signal": "Monitor 'neck massager' TikTok views and Google Trends search acceleration in late December",
+        "image_keywords": "neck shoulder massager heat,electric massage pillow nodes,portable neck relief device",
+        "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg"
       }
     ],
     "categories_to_watch": [
       {
-        "category": "Korean Skincare & K-Beauty",
+        "category": "Smart Rings & Wearable Health Trackers",
         "momentum": "exploding",
-        "reason": "Four distinct Korean skincare SKUs (BIODANCE, Medicube x2, Clean Skin Club) occupy Amazon Beauty top 10 simultaneously in December 2026, confirming K-beauty has fully crossed into mainstream US mass-market demand with no sign of deceleration."
+        "reason": "Oura Ring 5 Sizing Kit hitting Amazon Electronics Top 10 confirms smart rings have gone mass-market in 2026; white-label alternatives are the dropship play of the next 6 months"
       },
       {
-        "category": "Insulated Drinkware & Tumblers",
+        "category": "Insulated Drinkware (40oz Tumblers, Coffee Cups, Water Bottles)",
+        "momentum": "exploding",
+        "reason": "Three separate insulated drinkware brands occupy Home & Kitchen Top 7 simultaneously — this category shows no sign of saturation and white-label margins remain extremely healthy"
+      },
+      {
+        "category": "Portable Bluetooth Speakers (Ultra-Compact Waterproof)",
+        "momentum": "rising",
+        "reason": "JBL Go 4 and Go 5 both ranking in Amazon Top 20 Electronics simultaneously shows the ultra-compact speaker category is in a growth phase with strong gifting and outdoor lifestyle demand"
+      },
+      {
+        "category": "MagSafe Phone Accessories & iPhone 18 Cases",
+        "momentum": "rising",
+        "reason": "iPhone 18 Pro Max cases entering Amazon Electronics Top 20 signals a fresh device cycle — accessories for new iPhone models always create a 3–6 month dropship golden window"
+      },
+      {
+        "category": "Home Organization & Closet Accessories",
         "momentum": "stable",
-        "reason": "Three separate tumbler/bottle brands occupy Amazon H&K top 3, confirming category durability; ceramic-lined and specialty lid innovations are creating new sub-niches worth targeting before they commoditize."
+        "reason": "Velvet hangers and storage solutions maintain consistent Amazon Top 10 placement year-round; reliable evergreen category ideal for building steady dropship revenue alongside seasonal plays"
       },
       {
-        "category": "Home Fragrance & Candle Accessories",
+        "category": "Post-Holiday Wellness & Fitness Devices",
         "momentum": "rising",
-        "reason": "Two Yankee Candle SKUs plus a candle warmer lamp all chart simultaneously in December, signaling a broadening of consumer spending from candles themselves to the ecosystem of candle accessories including warmers, holders, and snuffers."
+        "reason": "New Year resolution buying (Jan 1–21) will spike demand for home fitness, sleep tech, and skincare devices — smart dropshippers should be inventoried and running ads by December 27"
       },
       {
-        "category": "Cozy Home & Bedroom Comfort",
+        "category": "Home Fragrance & Cozy Home Decor",
         "momentum": "rising",
-        "reason": "Sheet sets, pillowcases, throw blankets, and humidifiers are all trending together in a 'cozy home' supercycle fueled by TikTok interior content — a broader behavioral shift toward home investment spending post-pandemic that continues into 2026."
-      },
-      {
-        "category": "Portable Cleaning Appliances",
-        "momentum": "rising",
-        "reason": "BISSELL Little Green in top 15 during holiday season confirms 'cleaning transformation' content on TikTok has permanently elevated demand for compact, photogenic cleaning gadgets beyond typical seasonal peaks."
-      },
-      {
-        "category": "Sustainable & Certified Beauty Consumables",
-        "momentum": "rising",
-        "reason": "Oeko-Tex, biobased, and cruelty-free certifications appear in product titles across both H&K and Beauty categories, indicating consumers are actively filtering for certified products — a positioning premium dropshippers can leverage."
-      },
-      {
-        "category": "Gift-Positioned Self-Care Products",
-        "momentum": "exploding",
-        "reason": "Stocking stuffer and 'gifts for women' keywords appear in 7+ top-20 Amazon listings simultaneously, confirming December 2026 gifting behavior is concentrating in affordable self-care SKUs under $40 — a category that benefits dropshippers on thin logistics."
+        "reason": "Yankee Candle and throw blankets both ranking in Home & Kitchen Top 10 in December reflects the sustained 'cozy home aesthetic' trend that continues well into Q1 2027 on TikTok"
       }
     ],
     "avoid": [
       {
         "rank": 1,
-        "product_type": "Amazon Echo / Smart Display Devices (Echo Show 11, Echo Show 5)",
-        "reason": "Heavily branded Amazon proprietary hardware — cannot be dropshipped, no white-label equivalent, margin is zero, and Amazon itself is the retailer and manufacturer. Attempting to source or resell these creates counterfeit risk and account suspension."
+        "product_type": "Apple AirPods, Apple Watch, Apple iPad (branded Apple hardware)",
+        "reason": "Heavily branded Apple products dominate the Top 5 Amazon Electronics but are impossible to dropship — no authorized reseller path, MAP pricing violations risk, and Amazon will suppress third-party listings; zero viable margin for dropshippers"
       },
       {
         "rank": 2,
-        "product_type": "Branded Name Mascara and Mass-Market Makeup (Maybelline Sky High Mascara)",
-        "reason": "Authorized resale of branded cosmetics requires distributor relationships, FDA labeling compliance for color cosmetics, and faces intense price competition from Amazon itself and big-box retailers — no viable dropship margin exists."
+        "product_type": "Beats Headphones (Beats Studio Pro, Beats Solo 4)",
+        "reason": "Beats is Apple-owned and brand-controlled — same MAP and listing suppression risks as Apple hardware; authentic units require authorized wholesale accounts unavailable to dropshippers, and counterfeit risk is severe"
       },
       {
         "rank": 3,
-        "product_type": "Branded Candles with Proprietary Fragrance (Yankee Candle Balsam & Cedar, MidSummer's Night)",
-        "reason": "Yankee Candle is a heavily trademark-protected brand; reselling authentic product at margin is impossible, and listing knockoffs risks IP violation takedowns. The branded candle market is locked — focus on accessories (warmers) instead."
+        "product_type": "Amazon Echo Dot, Amazon Fire TV Stick, Blink Subscription Plans (Amazon-branded hardware)",
+        "reason": "Amazon-branded devices are sold at near-zero margin by Amazon itself — any third-party dropshipper will be immediately undercut, and Amazon actively buries non-Amazon listings for its own hardware on its platform"
       },
       {
         "rank": 4,
-        "product_type": "Branded Smart Home Ecosystem Devices (Amazon Echo Family)",
-        "reason": "Beyond the Amazon Echo specifically, any branded smart home device (Google Nest, Ring, etc.) carries zero dropship potential due to MAP pricing enforcement, warranty restrictions, and manufacturer direct-to-consumer channel dominance."
+        "product_type": "Life360 Tile Bluetooth Tracker (branded tracker, $15–$25 price point)",
+        "reason": "At the retail price point of $15–$25 for branded Tile trackers, margins after COGS, shipping, and fees collapse to under $3 per unit — too thin for sustainable dropship operation; generic alternatives are a better play"
       },
       {
         "rank": 5,
-        "product_type": "Ultra-Low-Ticket Household Commodities Under $10 (single-pack makeup remover wipes, single picture frames)",
-        "reason": "Products retailing under $10–$12 (individual wipe packs, single-unit low-cost items) cannot sustain dropship margin after COGS, shipping, platform fees, and ad spend — the unit economics break below roughly $14 retail for lightweight goods."
+        "product_type": "Amazon Basics Bed Sheets and Hanger Packs (Amazon private label)",
+        "reason": "Amazon Basics is Amazon's own private label — ranking against these on Amazon's platform is futile as they will always have buy-box priority, promotional placement, and pricing advantages no dropshipper can match"
       }
     ],
-    "market_insights": "December 2026 presents one of the strongest dropshipping windows of the year, with two overlapping demand drivers: holiday gifting peaking through December 24 and early January 'new year, new me' consumer resets beginning December 26. The data reveals a clear bifurcation — beauty and skincare (especially Korean-origin formats) are dominating the gifting conversation with high-margin, lightweight SKUs ideal for dropshipping, while home comfort categories (bedding, throws, humidifiers, candle accessories) are riding a durable 'cozy home investment' macro trend that extends well beyond seasonal peaks. Dropshippers should weight inventory decisions toward self-care and Korean skincare consumables for the next 10 days, then pivot sourcing attention to home organization, drinkware, and wellness appliances for the January reset wave.\n\nA notable structural shift visible in this data is the mainstreaming of K-beauty ingredients and formats — PDRN salmon DNA, hydrogel masks, and dual-texture toner pads are no longer niche imports but top-10 Amazon bestsellers with mainstream American consumers. This creates a durable opportunity for dropshippers who can source unbranded or white-label equivalents from Korean OEM suppliers and position them with ingredient-led marketing. Additionally, the candle warmer lamp category represents an underappreciated sweet spot: high perceived value, photogenic for TikTok content, gift-ready price point, and not yet dominated by a single brand at scale — exactly the conditions that generate 60–80% gross margins for fast-moving dropshippers.",
-    "data_quality_note": "Input data was limited to Amazon Bestseller rankings for Home & Kitchen and Beauty & Personal Care only — TikTok trending data, Google Trends queries, and Amazon Movers & Shakers signals were not provided in the raw dataset, so TikTok and Google platform assessments were inferred from category knowledge and December 2026 seasonal context rather than directly observed platform data."
+    "market_insights": "December 2026 is showing a textbook holiday electronics and gifting peak, with the Amazon data confirming that portable audio (JBL Go series occupying two spots in Top 20), insulated drinkware (three brands in Home & Kitchen Top 10), and new Apple device accessories (iPhone 18 cases, AirPods Pro 3) are all in full consumer demand mode. For dropshippers, the critical insight is to avoid chasing the branded items and instead source white-label equivalents in the same categories — 40oz tumblers, compact Bluetooth speakers, MagSafe-compatible cases, and multi-port USB surge protectors all have abundant generic sourcing options that can ride this exact search demand. The smart ring signal from the Oura Ring 5 Sizing Kit is the most exciting emerging category — when sizing kits outsell most consumer electronics, it means the actual ring category is massive and the white-label market is just getting started.\n\nThe forward-looking play for savvy dropshippers is to begin pre-positioning for the January resolution spike that arrives like clockwork starting December 27. Fitness (resistance bands, yoga mats), sleep wellness (sunrise alarm clocks, weighted blankets), home skincare devices (LED masks, face rollers), and home organization all spike sharply in the first three weeks of January and are universally lightweight, easy to source, and extremely TikTok-content-friendly. Any dropshipper who is only thinking about December 25 is leaving significant January revenue on the table — the resolution consumer is a motivated buyer with gift card money to spend and a genuine behavioral trigger driving purchase intent.",
+    "data_quality_note": "TikTok and Google Trends platform data was absent from the raw data provided — all recommendations are derived exclusively from Amazon bestseller signals, with TikTok and Google purchase intent inferred from category knowledge and historical seasonal patterns rather than live platform data; treat TikTok-tagged items as directional estimates pending live data validation."
   },
   "raw_sample": [
     {
-      "name": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe",
+      "name": "blink plus plan with monthly auto-renewal",
+      "rank": 1,
+      "rating": "4.4",
+      "price": "$11.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/31YHGbJsldL._AC_UL300_SR300,200_.png",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple AirPods 5 Wireless Earbuds with Active Noise Cancellation | Bluetooth Headphones, Personalized Spatial Audio, Live Translation, USB-C Charging Case, H2 Chip",
+      "rank": 2,
+      "rating": "4.4",
+      "price": "$89.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/618C8GA55KL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple AirTag (2nd Generation): Tracker for Keychain, Wallet, and More; Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
+      "rank": 3,
+      "rating": "4.6",
+      "price": "$4500",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Qd9Z9caRL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple EarPods Headphones with USB-C Plug, Wired Ear Buds with Built-in Remote to Control Music, Phone Calls, and Volume",
+      "rank": 4,
+      "rating": "4.5",
+      "price": "$19.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/513OSdW4elL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple AirPods Pro 3 Wireless Earbuds with Active Noise Cancellation | Live Translation, Heart Rate Sensing, Hearing Aid Feature, Bluetooth Headphones, Spatial Audio, USB-C Charging",
+      "rank": 5,
+      "rating": "4.4",
+      "price": "$149.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61solmQSSlL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+      "rank": 6,
+      "rating": "4.6",
+      "price": "$99.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/515FE+S4yLL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Roku Streaming Stick HD with Voice Remote | Compact HD Streaming Device for TV with Roku Voice Remote & Long-Range Wi-Fi - Free & Live Local News, Sports",
+      "rank": 7,
+      "rating": "4.6",
+      "price": "$19.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71CBWyQfKhL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "JBL Go 4 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy bass, 7-Hour Built-in Battery, Made in Part with Recycled Materials (Black)",
+      "rank": 8,
+      "rating": "4.6",
+      "price": "$31.95",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71kzInVwzgL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
+      "rank": 9,
+      "rating": "4.5",
+      "price": "$199.95",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61u-OaDSfQL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "OURA Ring 5 Sizing Kit - Size Before You Buy | Unique Sizing, Not Standard Ring Sizing - Receive Amazon Credit for Oura Ring 5 Purchase",
+      "rank": 10,
+      "rating": "4.6",
+      "price": "$10.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61HAkWN1-LL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Life360 Tile - Bluetooth Tracker, Keys Finder and Item Locator for Keys, Bags and More. Phone Finder. Both iOS and Android Compatible. 1-Pack (Black)",
+      "rank": 11,
+      "rating": "4.2",
+      "price": "$14.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81SYpSm0gNL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple Watch SE 3 GPS 40mm Smartwatch | Starlight Aluminum Case, Sand Sport Band - S/M. Fitness + Sleep + Cycle Tracking, Heart Rate, Vitals, Safety",
+      "rank": 12,
+      "rating": "4.7",
+      "price": "$199.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61hDZx1bOoL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "JBL Tune 530BT (2026) – Wireless On-Ear Bluetooth Headphones (Black) | JBL Pure Bass Sound, Up to 76H Battery Life (19H More Than Previous Gen), Lightweight, 2 Beamforming Mics for Clear Calls",
+      "rank": 13,
+      "rating": "4.5",
+      "price": "$29.95",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71bxgOa0vCL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple iPad 11-inch: A16 chip, 11-inch Model, Liquid Retina Display, 128GB, Wi-Fi 6, 12MP Front/12MP Back Camera, Touch ID, All-Day Battery Life — Silver",
+      "rank": 14,
+      "rating": "4.7",
+      "price": "$52499",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Q-vahOT9L._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Amazon Echo Dot (5th gen), Vibrant sounding speaker, Great for bedrooms, dining rooms and offices, Designed for Alexa+, Charcoal",
+      "rank": 15,
+      "rating": "4.7",
+      "price": "$39.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71hNp8d9WvL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Amazon Fire TV Stick HD (newest model), free & live TV, Alexa Voice Remote, powered by the TV, effortless setup, find shows faster with Alexa+",
+      "rank": 16,
+      "rating": "4.2",
+      "price": "$17.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/610j-wmxRcL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "JBL Go 5 - Ultra-portable IP68 waterproof & drop-proof speaker (Black) | JBL legendary sound & ambient edge lighting, Up to 10Hrs of Playtime, AirTouch instant stereo pairing or connect via Auracast",
+      "rank": 17,
+      "rating": "4.7",
+      "price": "$39.95",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/716d1HFuLLL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Miracase Magnetic for iPhone 18 Pro Max Case 6.9\", Glacier Blue | Translucent Matte, Compatible with MagSafe, N56 Stronger Magnets, Military Grade Drop Proof, Rugged Shockproof Protective",
+      "rank": 18,
+      "rating": "4.5",
+      "price": "$19.79",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61QBBf1CHiL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Apple Watch Series 12 GPS 42mm Smartwatch | Light Gold Aluminum Case, Sand Sport Band - S/M. Health + Fitness + Sleep Tracking, Heart Rate, Safety",
+      "rank": 19,
+      "rating": "4.7",
+      "price": "$299.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YX4bH7zaL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "YISHU 6Ft Surge Protector Power Strip with 8 Widely Outlets & 4 USB Ports | 3 Side Outlet Extender with 6 Feet Extension Cord, Flat Plug, for Home, Office, College Dorm Room Essentials",
+      "rank": 20,
+      "rating": "4.6",
+      "price": "$9.98",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51OrfSnTVwL._AC_UL300_SR300,200_.jpg",
+      "category": "Electronics",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe",
       "rank": 1,
       "rating": "4.6",
-      "price": "$26.99",
+      "price": "$2399",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Sn-cOmIHL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51rnEI9emNL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Very, Very Dark | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
+      "rank": 2,
+      "rating": "4.6",
+      "price": "$29.97",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/718RbhzhVbL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable",
+      "rank": 3,
+      "rating": "4.6",
+      "price": "$3295",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qtzqR6oOL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
       "name": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Ash | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
-      "rank": 2,
+      "rank": 4,
       "rating": "4.7",
       "price": null,
       "review_count": null,
@@ -603,63 +826,30 @@
       "platform": "amazon"
     },
     {
-      "name": "Owala FreeSip Stainless Steel Water Bottle 32 oz Black Cherry | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
-      "rank": 3,
-      "rating": "4.6",
-      "price": "$28.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/411VuaxGFsL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Queen Size 4 Piece Sheet Set - Comfy Breathable & Cooling Sheets - White | Hotel Luxury Bed Sheets for Women, Men, Kids & Teens, Deep Pockets, Easy-Fit, Extra Soft & Wrinkle Free Sheets, Oeko-Tex",
-      "rank": 4,
-      "rating": "4.5",
-      "price": "$24.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71zGC0oAIXL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+, Graphite",
+      "name": "Queen Size 4 Piece Sheet Set - Breathable & Cooling Sheets - Dark Grey | Hotel Luxury Bed Sheets for Women, Men, Kids & Teens, Deep Pockets, Easy-Fit, Extra Soft & Wrinkle Free Sheets, Oeko-Tex",
       "rank": 5,
-      "rating": "4.2",
-      "price": "$154.99",
+      "rating": "4.5",
+      "price": "$22.16",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Aqp1X3LzL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/813JS2zoiPL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Amazon Basics Lightweight Super Soft Breathable Wrinkle-Resistant Microfiber 4-Piece Bed Sheet Set with 14-Inch Deep Pockets, Queen, Bright White, Solid",
+      "name": "Amazon Basics Lightweight Breathable Super Soft Easy Care Wrinkle Resistant Brushed Microfiber 3 Piece Bed Sheet Set with 14-Inch Deep Pockets, Twin, Black, Solid",
       "rank": 6,
       "rating": "4.5",
-      "price": "$18.44",
+      "price": "$10.58",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61KCbJGpAFL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Yankee Candle MidSummer's Night Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable",
-      "rank": 7,
-      "rating": "4.6",
-      "price": "$13.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71qtzqR6oOL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61+FwDETy3L._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
       "name": "Owala SmoothSip Slider Insulated Stainless Steel Coffee Tumbler, Reusable Iced Coffee Cup, Hot Coffee Travel Mug, BPA Free 12 oz, Vanilla Bean",
-      "rank": 8,
+      "rank": 7,
       "rating": "4.6",
       "price": "$24.98",
       "review_count": null,
@@ -670,7 +860,7 @@
     },
     {
       "name": "Bedsure GentleSoft White Throw Blanket for Couch - Christmas Decorations for Home Room Decor, Christmas Birthday Gifts for Women Mom Her Girls, Cozy Fleece Thanksgiving Blanket, Off White, 50x60 in",
-      "rank": 9,
+      "rank": 8,
       "rating": "4.5",
       "price": "$15.99",
       "review_count": null,
@@ -681,11 +871,22 @@
     },
     {
       "name": "upsimples 11x14 Picture Frame, Wall Decor Photo Frames, Black 1 Pack | 11 x 14 Frame, 8x10 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
-      "rank": 10,
+      "rank": 9,
       "rating": "4.4",
       "price": "$6.28",
       "review_count": null,
       "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Si2QlAb3L._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers, Closet Organizer, Black, 50-Pack",
+      "rank": 10,
+      "rating": "4.8",
+      "price": "$17.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Cn1+lUraL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -702,12 +903,12 @@
       "platform": "amazon"
     },
     {
-      "name": "Amazon Basics Slim Velvet Non-Slip Space Saving Suit Clothes Hangers for Closet Organization, Black/Silver, 30-Pack",
+      "name": "Amazon Echo Show 11 (newest model), Vibrant Full-HD 11\" display with more viewing area and spatial audio, Designed for Alexa+, Graphite",
       "rank": 12,
-      "rating": "4.8",
-      "price": "$14.23",
+      "rating": "4.2",
+      "price": "$154.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/617+Wg+p7WL._AC_UL300_SR300,200_.jpg",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51Aqp1X3LzL._AC_UL300_SR300,200_.jpg",
       "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
@@ -724,8 +925,30 @@
       "platform": "amazon"
     },
     {
-      "name": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bottom Magnets, Cute Lightweight Bathroom Curtain, Fits Standard Tub 72\" Length",
+      "name": "Yankee Candle Balsam & Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable",
       "rank": 14,
+      "rating": "4.6",
+      "price": "$2999",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81y0P92PBEL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer with 2 Bulbs, Home Living Room Decor Christmas Decorations Gifts for Women Mom Her",
+      "rank": 15,
+      "rating": "4.6",
+      "price": "$17.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/810vcJJDrkL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Barossa Design Oeko-tex Certified Shower Curtain Liner Standard Size, Clear | Waterproof PEVA, Rustproof Grommets, 3 Bottom Magnets, Cute Lightweight Bathroom Curtain, Fits Standard Tub 72\" Length",
+      "rank": 16,
       "rating": "4.5",
       "price": "$8.95",
       "review_count": null,
@@ -736,7 +959,7 @@
     },
     {
       "name": "Levoit Top Fill Humidifiers for Bedroom, 2.5L Tank for Large Room, 25dB | Easy to Fill & Clean, Quiet Cool Mist Air Humidifier for Home Baby Nursery & Plants, Auto Shut-off for Safety, 25H Lasting",
-      "rank": 15,
+      "rank": 17,
       "rating": "4.4",
       "price": "$29.77",
       "review_count": null,
@@ -746,8 +969,19 @@
       "platform": "amazon"
     },
     {
+      "name": "BEDLORE Waterproof Mattress Protector, Queen Size Mattress Pad Noiseless | Deep Pockets Fit 6\"-18\" Mattresses, Soft Breathable Dirt-proof Bed Mattress Cover Washable for Home, Bedroom, Hotel (Gray)",
+      "rank": 18,
+      "rating": "4.6",
+      "price": "$23.98",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81X+MBrUg+L._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
       "name": "Kitsch Satin Pillowcase With Zipper - Standard Size, Blush | Softer Than Silk Pillow Cases, Smooth Cooling Satin Pillow Case for Hair and Skin, Wrinkle-Free, Machine Washable",
-      "rank": 16,
+      "rank": 19,
       "rating": "4.6",
       "price": "$18.99",
       "review_count": null,
@@ -757,376 +991,123 @@
       "platform": "amazon"
     },
     {
-      "name": "Yankee Candle Balsam & Cedar Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable",
-      "rank": 17,
-      "rating": "4.6",
-      "price": "$13.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81y0P92PBEL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Amazon Echo Show 5 (newest model), Smart display, Designed for Alexa+, 2x the bass and clearer sound, Charcoal",
-      "rank": 18,
-      "rating": "4.2",
-      "price": "$64.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61gwIm-iSnL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "KITCHENAID Ribbed Soft Silicone Oven Mitt 2-Pack Set, 7.5\"x13\", Milkshake Tan",
-      "rank": 19,
-      "rating": "4.7",
-      "price": "$11.49",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61inGJMJlzL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "GODONLIF Candle Warmer Lamp with Timer, Birthday Gifts for Women Home Decor | 24h Cycle Timer Dimmable Wax Melt Warmer with 2 Bulbs, Home Living Room Decor Christmas Decorations Gifts for Women Mom Her",
+      "name": "Command Clear Indoor Mini Light Clips Value Pack, 45 Clips, 54 Strips, Damage-Free String Light Hangers for Home, Room, Wall, Office, and Dorm Decor, Great for Cable Management, Holds up to 0.3 lb",
       "rank": 20,
-      "rating": "4.6",
-      "price": "$17.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/810vcJJDrkL._AC_UL300_SR300,200_.jpg",
-      "category": "Home & Kitchen",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "eos Shea Better Body Lotion- Vanilla Cashmere,  24-Hour Moisture, 16 fl oz | Natural Shea Butter & Oil, Whipped Vanilla & Caramel, Lasting Hydration, 100% Vegan & Cruelty-Free, Apply to Dry Skin",
-      "rank": 1,
-      "rating": "4.7",
-      "price": "$9.97",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/717UE93EdGL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "medicube Toner Pads Zero Pore Pad 2.0 for Exfoliation and Pore Care | Dual-Textured Facial Pad with 4.5% AHA Lactic Acid, 0.45% BHA Salicylic Acid - For All, Korean Skin Care, 70 Pads, 1 Pack",
-      "rank": 2,
-      "rating": "4.6",
-      "price": "$18.90",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Mcspt-6AL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care",
-      "rank": 3,
-      "rating": "4.5",
-      "price": "$16.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51ubxqzNGIL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "medicube Jelly Gel Mask with Salmon DNA PDRN Pink Collagen, Plump & Hydrate | Overnight Face Mask for Glass Glow Skin - Hydration, Firming, Moisturizing & Elasticity Care, Korean Skincare, 28g x 4ea",
-      "rank": 4,
-      "rating": "4.6",
-      "price": "$19.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61An0jiJFvL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Mighty Patch Hero Cosmetics Original Nighttime Acne Pimple Patches, 36 Ct | #1 Hydrocolloid Acne Patches, Shrinking Zits & Whiteheads in 1 Use, Spot Treatment, Pimple Stickers for Face",
-      "rank": 5,
-      "rating": "4.6",
-      "price": "$11.97",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/619GVXIlhjL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying, Buildable Mascara Formula, Up to 24HR Wear",
-      "rank": 6,
-      "rating": "4.5",
-      "price": "$9.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Q+MCFRkTL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line Patches, Depuffing Eye Mask, Stocking Stuffers, Gifts for Women, Korean Skin Care",
-      "rank": 7,
-      "rating": "4.6",
-      "price": "$19.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61jB74Wpd5L._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Neutrogena Makeup Remover Wipes, 2 Pack of 25 Ct | Daily Ultra-Soft Face Cleansing Towelettes, Gently Remove Oil & Waterproof Makeup, No Alcohol & Plant-Based Cloth, Twin Pack",
-      "rank": 8,
-      "rating": "4.8",
-      "price": "$9.97",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71JnbwZyFoL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Clean Skin Club Clean Towels XL®, 100% USDA Biobased Face Towel, Disposable Face Towelette, Eczema Association Accepted, Makeup Remover Dry Wipes, Ultra Soft, 1 Pack, 50 Ct",
-      "rank": 9,
-      "rating": "4.8",
-      "price": "$17.95",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61Cn1ooILhL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Neutrogena Makeup Remover Towelettes, Daily Single Face Towelettes, 20 Ct | Makeup Remover, Makeup Removing Cleansing Wipes, Suitable for Dirt & Oil Removal, Alcohol-Free",
-      "rank": 10,
-      "rating": "4.8",
-      "price": "$5.97",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71XBVncqBGL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "La Roche-Posay Toleriane Double Repair Face Moisturizer | Daily face cream with glycerin, niacinamide and ceramide for all skin types. Oil free and fragrance free.",
-      "rank": 11,
-      "rating": "4.6",
-      "price": "$24.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51SXpf82R2L._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics)",
-      "rank": 12,
-      "rating": "4.7",
-      "price": "$2.57",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61oqFXQSJIL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin Barrier, Hydration & Plumping, 1.69 fl.oz",
-      "rank": 13,
-      "rating": "4.5",
-      "price": "$14.90",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61aDluwKSxL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "LANEIGE Lip Sleeping Mask, Overnight Care for Dry, Flaky Lips, 0.7 oz/20 g | Clinically tested Korean Overnight Lip Mask with Berry Fruit Complex, Vitamin C, Shea and Murumuru Seed Butters",
-      "rank": 14,
-      "rating": "4.7",
-      "price": "$18.40",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61OLngxoZYL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Burt's Bees 100% Natural Moisturizing Lip Balm (Original Beeswax) | Lip Moisturizer with Beeswax, Tint-Free, 100 Percent Natural Origin Conditioning Treatment, Easy to Take Anywhere",
-      "rank": 15,
-      "rating": "4.8",
-      "price": "$10.15",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81Ve-s0I-5L._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Body Restore Shower Steamers Aromatherapy, Gifts for Women, Bloom 6 Pack | Stocking Stuffers & Birthday Gifts for Women & Men, Spa Stress Relief & Relaxation, 6 Scent Essential Oil Tablets",
-      "rank": 16,
-      "rating": "4.5",
-      "price": "$9.99",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71tsJE8r5BL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Illiyoon Ceramide Ato Concentrate Cream | Moisturizer for Dry & Sensitive Skin, 100hr Lasting Hydration, For Face & Body, Gentle for Infants, Moisture Barrier Repair, Vegan Certified, 6.76 fl.oz.",
-      "rank": 17,
-      "rating": "4.7",
-      "price": "$25.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61hAWsxPtRL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "La Roche-Posay Cicaplast Balm B5, Barrier Repair Cream for Dry Skin | Skin healing cream with centella asiatica, shea butter & panthenol. Multi-purpose face, body & hand balm. Baby safe.",
-      "rank": 18,
-      "rating": "4.7",
-      "price": "$13.69",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/713Ca5aXpyL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist | Hair & Body Spray for Women",
-      "rank": 19,
-      "rating": "4.7",
-      "price": "$26.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61eXe6NOAuL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Tree Hut Vanilla Body Scrub, Exfoliating Sugar Scrub, Vegan, 18 Oz | Exfoliating & Nourishing with Shea Butter & Essential Oils, Body Exfoliator for All Skin Types, Self Care Gifts for Women",
-      "rank": 20,
-      "rating": "4.7",
-      "price": "$8.94",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61teCug7yHL._AC_UL300_SR300,200_.jpg",
-      "category": "Beauty & Personal Care",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Owala FreeSip Stainless Steel Water Bottle 24 oz Angel Food Cake | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated",
-      "rank": 1,
-      "rating": "4.6",
-      "price": "$24.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51uA1LV5hpL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Owala FreeSip Sway Stainless Steel Water Bottle 40 oz Foggy Tide | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Bucket Handle | Triple-Wall Insulated",
-      "rank": 2,
-      "rating": "4.6",
-      "price": "$36.00",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61s+DOVawZL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "Headlamp Rechargeable 2PCS, 230° Wide Beam Head Lamp LED with Motion Sensor for Adults - Camping Accessories Gear, Waterproof Head Light Flashlight for Hiking, Running, Repairing, Fishing, Cycling",
-      "rank": 3,
       "rating": "4.4",
-      "price": "$24.99",
+      "price": "$11.66",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61YBoQtYZVL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81K249QFvEL._AC_UL300_SR300,200_.jpg",
+      "category": "Home & Kitchen",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Hand Warmers Rechargeable 2 Pack, Smart Chips Electric Hand Warmers, 20Hrs Long Safe Heat, Portable Pocket Heater, Gifts for Christmas, Outdoor, Hunting, Golf, Camping Accessories",
+      "name": "Horizon Group USA Slimygloop Gelli Gels, Kpop Demon Hunters Derpy | Slow-Flow Glitter Squishy Sensory Toys, Squeeze Stress Ball for Kids and Teens, Satisfying Sugar Squish Fidget",
+      "rank": 1,
+      "rating": "4.4",
+      "price": "$8.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81ipB-3b6JL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "ZipString Aracna Glow-in-the-Dark Webshooter String Launcher Toy | With Travel Box & Fluorescent Strings, For Kids, Teens & Adults, Patented, Reloading, Durable, Superhero Web Shooting Action",
+      "rank": 2,
+      "rating": "4.4",
+      "price": "$35.99",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81n6MaTUelL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "Disney Store Official Buzz Lightyear Interactive Talking Action Figure from Toy Story, Features 10+ English Phrases, Interacts with Other Figures and Toys",
+      "rank": 3,
+      "rating": "4.7",
+      "price": "$32.00",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/713M+bcQESL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "LeapFrog Learning Friends 100 Words Book",
       "rank": 4,
-      "rating": "4.6",
-      "price": "$19.99",
+      "rating": "4.8",
+      "price": null,
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/719bvl0LppL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71wQb2LWUkL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "HydroJug Sport 40 oz Insulated Stainless Steel Water Bottle, Pink Sand | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe",
+      "name": "LEGO Botanicals Rocking Plants 11506 | Building Toys for Girls & Boys, Ages 9+, Decor for Dorm Room or Kids Bedroom, 253 Pieces, Gift Idea",
       "rank": 5,
-      "rating": "4.5",
-      "price": "$23.99",
+      "rating": "4.9",
+      "price": "$18.39",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/51nXX90MEVL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71FGzuut8fL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Callaway Golf Supersoft Golf Balls",
+      "name": "Crayola Globbles Fidget Toy, 6ct, Sticky Stress Ball, Kid Stocking Stuffers | Holiday Gift for Kids & Adults, Squishy Balls, Calming Sensory Gifts for Stress Relief",
       "rank": 6,
-      "rating": "4.8",
-      "price": "$24.99",
+      "rating": "4.5",
+      "price": "$10.95",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Lkb3jAQnL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71uE0L7cFOL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Boxbollen® Boxing Reflex Ball - Celebrity-Endorsed Home Workout Game - App-Connected Punch Counter - Hand Eye Coordination Training Ball - Christmas Gift for Boxers, All Ages - Stocking Stuffer",
+      "name": "Taba Squishy Making Kit for Kids - Squishies Craft Kits - Christmas Gifts | Kids Crafts - 8 9 10 11 12 Year Old Girl Birthday Gift - Kids Crafts - Arts and Crafts for Kid for 8-12 - Toys for Girls",
       "rank": 7,
-      "rating": "4.0",
-      "price": "$26.98",
+      "rating": "4.2",
+      "price": "$25.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71Q63K13MCL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81y-GXnvBXL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "Amazon Basics Neoprene Dumbbell Hand Weights for Exercise and Muscle Toning",
+      "name": "Morf Worm 3D Sensory Fidget Toys for Kids, Teens & Adults, Rainbow, Small | Quiet fidget toy for classroom, office & travel. Sensory toy for focus, stress & anxiety. Squish, stretch & bend!",
       "rank": 8,
-      "rating": "4.8",
-      "price": "$25.34",
+      "rating": "4.3",
+      "price": "$12.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/61dSKShHhxL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81BsmhTDkQL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     },
     {
-      "name": "HotHands Hand Warmers Value Pack, 10 Pairs - America's Favorite Warmer",
+      "name": "USAOPOLY Flip 7: PEG Card Game | Fast-Paced Game, Easy-to-Learn Rules, Highly Replayable",
+      "rank": 9,
+      "rating": "4.9",
+      "price": "$7.97",
+      "review_count": null,
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81TDmzGR+NL._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
+      "list_type": "bestseller",
+      "platform": "amazon"
+    },
+    {
+      "name": "LEGO Creator 3 in 1 Cute Hamster with a Flower 31376 | Building Toys for Girls & Boys, Ages 7+, 3 Building Options, Kids Bedroom & Desk Décor, 166 Pieces, Gift for Birthdays",
       "rank": 10,
-      "rating": "4.8",
-      "price": "$7.48",
+      "rating": "4.9",
+      "price": "$6.99",
       "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/71rF-0jsK1L._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
-      "list_type": "bestseller",
-      "platform": "amazon"
-    },
-    {
-      "name": "HotHands Hand Warmers Bulk Pack, 40 Pairs - America's Favorite Warmer",
-      "rank": 11,
-      "rating": "4.8",
-      "price": "$25.60",
-      "review_count": null,
-      "image_url": "https://images-na.ssl-images-amazon.com/images/I/81LIVrFpRqL._AC_UL300_SR300,200_.jpg",
-      "category": "Sports & Outdoors",
+      "image_url": "https://images-na.ssl-images-amazon.com/images/I/713PfQ42y7L._AC_UL300_SR300,200_.jpg",
+      "category": "Toys & Games",
       "list_type": "bestseller",
       "platform": "amazon"
     }
